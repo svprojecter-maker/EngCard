@@ -1,7 +1,7 @@
-import {CATEGORIES,normalizeWord,norm,uid} from './vocabulary.js?v=2';
+import {CATEGORIES,normalizeWord,norm,uid} from './vocabulary.js?v=3';
 import {rebuildProgress,dayKey,MODES} from './progress.js';
 export const VERSION=1;
-export const SEED_EDITION=2;
+export const SEED_EDITION=3;
 export const STORAGE_KEY='my-english:state';
 export const defaultSettings=()=>({theme:'light',dailyGoal:10,defaultCount:20,showIPA:true,showPronunciation:true,showExamples:true,autoSpeech:false,speechRate:1,voice:'',targetDate:'2027-03-16',targetWords:500});
 const int=(v,f,min,max)=>Number.isInteger(Number(v))&&Number(v)>=min&&Number(v)<=max?Number(v):f;
@@ -56,8 +56,8 @@ export function mergeStarterEdition(state,rawSeed){
     }
   }
   for(const starter of rawSeed){
-    if(starter.introducedIn!==SEED_EDITION||present.has(seedKey(starter)))continue;
-    // Import only the new edition, never resurrect deleted original starter words.
+    if(!(starter.introducedIn>state.seedEdition&&starter.introducedIn<=SEED_EDITION)||present.has(seedKey(starter)))continue;
+    // Import every missed edition, never resurrect cards deleted from an already installed edition.
     const w=normalizeWord({...starter,id:usedIds.has(starter.id)?uid():starter.id});
     state.words.push(w);usedIds.add(w.id);present.add(seedKey(w));
   }
