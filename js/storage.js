@@ -1,7 +1,7 @@
-import {CATEGORIES,normalizeWord,norm,uid} from './vocabulary.js?v=5';
+import {CATEGORIES,normalizeWord,norm,uid} from './vocabulary.js?v=6';
 import {rebuildProgress,dayKey,MODES} from './progress.js';
 export const VERSION=1;
-export const SEED_EDITION=4;
+export const SEED_EDITION=5;
 export const STORAGE_KEY='my-english:state';
 export const defaultSettings=()=>({theme:'light',dailyGoal:10,defaultCount:20,showIPA:true,showPronunciation:true,showExamples:true,autoSpeech:false,speechRate:1,voice:'',targetDate:'2027-03-16',targetWords:500});
 const int=(v,f,min,max)=>Number.isInteger(Number(v))&&Number(v)>=min&&Number(v)<=max?Number(v):f;

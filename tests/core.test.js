@@ -11,8 +11,8 @@ const seed=JSON.parse(readFileSync(new URL('../data/vocabulary.json',import.meta
 const words=seed.map(w=>normalizeWord(w));
 const memory=()=>{const data=new Map();return {getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v)}};
 const answer=(mode,result,day,wordId=words[0].id)=>({mode,result,day,at:day+'T10:00:00',wordId,sessionMode:mode,sessionId:'test'});
-test('718 distinct complete starter records in 26 categories',()=>{
-  assert.equal(seed.length,718);assert.equal(new Set(words.map(duplicateKey)).size,718);assert.equal(new Set(words.map(w=>w.id)).size,718);
+test('916 distinct complete starter records in 29 categories',()=>{
+  assert.equal(seed.length,916);assert.equal(new Set(words.map(duplicateKey)).size,916);assert.equal(new Set(words.map(w=>w.id)).size,916);
   assert.deepEqual([...new Set(words.map(w=>w.category))].sort(),[...CATEGORIES].sort());
   for(const w of words)for(const k of ['english','russian','ipa','pronunciationRu','pos','category','level','example','exampleRu'])assert.ok(w[k]);
 });
@@ -60,7 +60,7 @@ test('reload preserves edits, learned progress and an intentionally empty dictio
 test('corrupt storage remains untouched and quota errors are reported',async()=>{
   const mem=memory(),messages=[];mem.setItem(STORAGE_KEY,'oops');const s=new Store(new LocalAdapter(mem),x=>messages.push(x));
   await s.init(async()=>seed);assert.equal(s.canSave,false);assert.equal(s.save(),false);assert.equal(mem.getItem(STORAGE_KEY),'oops');assert.ok(messages.length);
-  const failing=new Store(new LocalAdapter({getItem:()=>null,setItem(){throw Error('quota')}}),x=>messages.push(x));await failing.init(async()=>seed);assert.equal(failing.state.words.length,718);assert.match(messages.at(-1),/сохранить/);
+  const failing=new Store(new LocalAdapter({getItem:()=>null,setItem(){throw Error('quota')}}),x=>messages.push(x));await failing.init(async()=>seed);assert.equal(failing.state.words.length,916);assert.match(messages.at(-1),/сохранить/);
 });
 test('backup restore validates, preserves settings and reconstructs answer progress',()=>{
   const s=emptyState();s.words=words.slice(0,2);s.settings.theme='dark';s.answers=[answer('enru','correct','2027-01-01')];s.sessions=[{id:'test',mode:'enru',startedAt:'2027-01-01T10:00:00',duration:1000,finished:true}];
@@ -79,13 +79,13 @@ test('CSV quoting, TSV with no header, JSON and import skip/update',()=>{
 });
 test('search/filter/sort and statistics are computed from actual results',()=>{
   const s=emptyState();s.words=words;s.answers=[answer('enru','correct','2027-01-01'),answer('write','wrong','2027-01-01',words[1].id)];s.progress={[words[0].id]:updateProgress(null,s.answers[0]),[words[1].id]:updateProgress(null,s.answers[1])};
-  const m=metrics(s,new Date('2027-01-01T12:00:00'));assert.equal(m.accuracy,50);assert.equal(m.todayStudied,2);assert.equal(m.todayNew,2);assert.equal(m.counts.new,716);
-  assert.equal(dailySeries(s.answers,14,new Date('2027-01-01T12:00:00')).at(-1).count,2);assert.equal(byCategory(s).reduce((n,x)=>n+x.total,0),718);assert.equal(byMode(s.answers).find(x=>x.mode==='write').percent,0);
+  const m=metrics(s,new Date('2027-01-01T12:00:00'));assert.equal(m.accuracy,50);assert.equal(m.todayStudied,2);assert.equal(m.todayNew,2);assert.equal(m.counts.new,914);
+  assert.equal(dailySeries(s.answers,14,new Date('2027-01-01T12:00:00')).at(-1).count,2);assert.equal(byCategory(s).reduce((n,x)=>n+x.total,0),916);assert.equal(byMode(s.answers).find(x=>x.mode==='write').percent,0);
   const filtered=searchVocabulary(words,{q:'паспорт',category:'Аэропорт',sort:'alphabet'},s.progress,statusOf);assert.ok(filtered.some(w=>w.english==='passport'));assert.ok(filtered.some(w=>w.english==='immigration'));
 });
 
 test('the calendar, numbers and all modal constructions are present',()=>{
-  assert.deepEqual(words.filter(w=>w.category==='Числительные').map(w=>w.english),['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty']);
+  assert.deepEqual(words.filter(w=>w.category==='Числительные').map(w=>w.english),['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty','hundred','second','third']);
   assert.equal(words.filter(w=>w.category==='Дни недели').length,7);
   assert.equal(words.filter(w=>w.category==='Месяцы').length,12);
   assert.equal(words.filter(w=>w.category==='Модальные глаголы и конструкции').length,14);
@@ -100,7 +100,7 @@ test('old dictionary is upgraded once, preserving answers, custom words, edited 
   const custom=normalizeWord({english:'one',russian:'один; единица',note:'Моя карточка'});
   original.words.push(custom);adapter.write(original);
   let s=new Store(adapter);await s.init(async()=>seed);
-  assert.equal(s.state.seedEdition,4);
+  assert.equal(s.state.seedEdition,5);
   assert.ok(!s.state.words.some(w=>w.english==='be'));
   assert.equal(s.state.words.find(w=>w.id===have.id).note,'Моя запись');
   assert.ok(s.state.words.find(w=>w.id===have.id).pronunciationRu);
@@ -117,7 +117,7 @@ test('a legacy intentionally empty dictionary is not repopulated',async()=>{
   const mem=memory(),adapter=new LocalAdapter(mem),legacy=emptyState();
   delete legacy.seedEdition;adapter.write(legacy);
   const s=new Store(adapter);await s.init(async()=>seed);
-  assert.equal(s.state.words.length,0);assert.equal(s.state.seedEdition,4);
+  assert.equal(s.state.words.length,0);assert.equal(s.state.seedEdition,5);
 });
 test('Cyrillic pronunciation survives CSV import and backup',()=>{
   const w=normalizeWord({english:'water',russian:'вода',ipa:'/ˈwɔːtə/',pronunciationRu:'уо́тэ',pronunciationNote:'Начальный /w/ не «в».'});
@@ -128,15 +128,15 @@ test('Cyrillic pronunciation survives CSV import and backup',()=>{
   assert.equal(previewImport(fromLibrary,fromLibrary.mapping,[])[0].word.pronunciationRu,'ту');
 });
 
-test('editions 3 and 4 add only missing cards to edition 2, ignoring manually imported equivalents',async()=>{
+test('editions 3, 4 and 5 add only missing cards to edition 2, ignoring manually imported equivalents',async()=>{
   const adapter=new LocalAdapter(memory()),legacy=emptyState();legacy.seedEdition=2;
   legacy.words=seed.filter(w=>w.introducedIn<=2&&w.english!=='twenty').map(w=>normalizeWord(w));
   const original=legacy.words.find(w=>w.english==='have');original.note='Моя правка';
   const manual=normalizeWord({english:'I',russian:'я',note:'Мой импорт'});
   legacy.words.push(manual);legacy.answers=[answer('write','wrong','2027-01-01',manual.id)];adapter.write(legacy);
   let s=new Store(adapter);await s.init(async()=>seed);
-  assert.equal(s.state.seedEdition,4);
-  assert.equal(s.state.words.length,717);
+  assert.equal(s.state.seedEdition,5);
+  assert.equal(s.state.words.length,915);
   assert.equal(s.state.words.filter(w=>w.english==='I').length,1);
   assert.equal(s.state.words.find(w=>w.english==='I').id,manual.id);
   assert.equal(s.state.words.find(w=>w.id===manual.id).note,'Мой импорт');
@@ -146,7 +146,7 @@ test('editions 3 and 4 add only missing cards to edition 2, ignoring manually im
   assert.ok(s.state.words.some(w=>w.english==='myself'));
   assert.ok(s.state.categories.includes('Частотные фразы'));
   s=new Store(adapter);await s.init(async()=>{throw Error('already upgraded')});
-  assert.equal(s.state.words.length,717);
+  assert.equal(s.state.words.length,915);
 });
 test('a stale cached seed is rejected, then retried without losing the previous vocabulary',async()=>{
   const adapter=new LocalAdapter(memory()),legacy=emptyState();legacy.seedEdition=2;
@@ -154,7 +154,7 @@ test('a stale cached seed is rejected, then retried without losing the previous 
   let s=new Store(adapter);await s.init(async()=>seed.filter(w=>w.introducedIn<=2));
   assert.equal(s.state.seedEdition,2);assert.equal(s.state.words.length,249);
   s=new Store(adapter);await s.init(async()=>seed);
-  assert.equal(s.state.words.length,718);assert.equal(s.state.seedEdition,4);
+  assert.equal(s.state.words.length,916);assert.equal(s.state.seedEdition,5);
 });
 test('edition 3 includes the 239 new cards in the requested blocks',()=>{
   const added=seed.filter(w=>w.introducedIn===3);
@@ -165,7 +165,7 @@ test('edition 3 includes the 239 new cards in the requested blocks',()=>{
   assert.equal(new Set(added.map(w=>w.english.toLowerCase())).size,239);
 });
 
-test('edition 4 adds 230 everyday and travel cards without changing earlier cards',async()=>{
+test('edition 4 contains 230 everyday cards; upgrades through edition 5 retain earlier cards',async()=>{
   const prior=seed.filter(w=>w.introducedIn<=3);
   const added=seed.filter(w=>w.introducedIn===4);
   assert.equal(prior.length,488);assert.equal(added.length,230);
@@ -180,11 +180,34 @@ test('edition 4 adds 230 everyday and travel cards without changing earlier card
   legacy.words.push(manual);
   legacy.answers=[answer('write','wrong','2027-01-01',manual.id)];adapter.write(legacy);
   let s=new Store(adapter);await s.init(async()=>seed);
-  assert.equal(s.state.seedEdition,4);assert.equal(s.state.words.length,717);
+  assert.equal(s.state.seedEdition,5);assert.equal(s.state.words.length,915);
   assert.equal(s.state.words.filter(w=>w.english==='bread').length,1);
   assert.equal(s.state.words.find(w=>w.english==='bread').id,manual.id);
   assert.equal(s.state.progress[manual.id].wrong,1);
   assert(!s.state.words.some(w=>w.english==='myself'));
   assert(s.state.categories.includes('Еда и напитки'));
-  s=new Store(adapter);await s.init(async()=>{throw Error('already upgraded')});assert.equal(s.state.words.length,717);
+  s=new Store(adapter);await s.init(async()=>{throw Error('already upgraded')});assert.equal(s.state.words.length,915);
+});
+
+test('edition 5 adds the 197 selected words and a without losing prior learner data',async()=>{
+  const prior=seed.filter(w=>w.introducedIn<=4);
+  const added=seed.filter(w=>w.introducedIn===5);
+  assert.equal(prior.length,718);assert.equal(added.length,198);
+  assert.equal(new Set(added.map(w=>w.english.toLowerCase())).size,198);
+  assert(added.every(w=>!prior.some(p=>p.english.toLowerCase()===w.english.toLowerCase())));
+  assert.deepEqual(added.filter(w=>w.category==='Артикли').map(w=>w.english),['a','an','the']);
+  assert.equal(added.filter(w=>w.category==='Цвета').length,8);
+  for(const key of ['accept','sign','about','food','okay','hospital','share','hundred'])assert(added.some(w=>w.english===key));
+  const adapter=new LocalAdapter(memory()),legacy=emptyState();legacy.seedEdition=4;
+  legacy.words=prior.filter(w=>w.english!=='bread').map(w=>normalizeWord(w));
+  const manual=normalizeWord({english:'okay',russian:'хорошо',note:'Моя карточка'});
+  legacy.words.push(manual);legacy.answers=[answer('write','wrong','2027-01-01',manual.id)];adapter.write(legacy);
+  let s=new Store(adapter);await s.init(async()=>seed);
+  assert.equal(s.state.seedEdition,5);assert.equal(s.state.words.length,915);
+  assert.equal(s.state.words.filter(w=>w.english==='okay').length,1);
+  assert.equal(s.state.words.find(w=>w.english==='okay').id,manual.id);
+  assert.equal(s.state.progress[manual.id].wrong,1);
+  assert(!s.state.words.some(w=>w.english==='bread'));
+  assert(s.state.categories.includes('Артикли'));
+  s=new Store(adapter);await s.init(async()=>{throw Error('already upgraded')});assert.equal(s.state.words.length,915);
 });
