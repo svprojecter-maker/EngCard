@@ -1,8 +1,8 @@
 export const LEVELS = ['A1','A2','B1','B2','C1','C2'];
 export const POS = ['Глагол','Существительное','Прилагательное','Наречие','Местоимение','Предлог','Союз','Числительное','Вопросительное слово','Выражение','Другое'];
-export const CATEGORIES = ['Основные глаголы','Вопросительные слова','Общение и вежливость','Аэропорт','Перелёт и багаж','Отель','Ресторан и бар','Деньги и оплата','Время и направления','Транспорт','Пляж и развлечения','Экскурсии','Здоровье и безопасность'];
-export const FIELDS = ['english','russian','ipa','pos','category','level','example','exampleRu','alternatives','note'];
-export const LABELS = {english:'Английский',russian:'Перевод',ipa:'Транскрипция',pos:'Часть речи',category:'Категория',level:'Уровень',example:'Пример',exampleRu:'Перевод примера',alternatives:'Альтернативы',note:'Примечание'};
+export const CATEGORIES = ['Основные глаголы','Вопросительные слова','Общение и вежливость','Аэропорт','Перелёт и багаж','Отель','Ресторан и бар','Деньги и оплата','Время и направления','Транспорт','Пляж и развлечения','Экскурсии','Здоровье и безопасность','Модальные глаголы и конструкции','Числительные','Дни недели','Месяцы'];
+export const FIELDS = ['english','russian','ipa','pronunciationRu','pronunciationNote','pos','category','level','example','exampleRu','alternatives','note'];
+export const LABELS = {english:'Английский',russian:'Перевод',ipa:'Транскрипция IPA',pronunciationRu:'Произношение русскими буквами',pronunciationNote:'Подсказка по произношению',pos:'Часть речи',category:'Категория',level:'Уровень',example:'Пример',exampleRu:'Перевод примера',alternatives:'Альтернативы',note:'Примечание'};
 export const uid = () => globalThis.crypto?.randomUUID?.() || Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
 export const norm = s => String(s ?? '').normalize('NFKC').trim().replace(/\s+/g,' ').toLowerCase().replace(/[’‘]/g,"'");
 export function normalizeWord(raw={}, existing=null) {
@@ -24,7 +24,7 @@ export const duplicateKey = w => norm(w.english)+'\u0000'+norm(w.russian);
 export const shuffle = arr => {const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 export function searchVocabulary(words, filters, progress, statusOf) {
   const q=norm(filters.q);
-  let list=words.filter(w=>(!q||norm([w.english,w.russian,w.ipa,w.note].join(' ')).includes(q)) &&
+  let list=words.filter(w=>(!q||norm([w.english,w.russian,w.ipa,w.pronunciationRu,w.note].join(' ')).includes(q)) &&
     (!filters.category||w.category===filters.category) && (!filters.pos||w.pos===filters.pos) &&
     (!filters.level||w.level===filters.level) && (!filters.status||statusOf(progress[w.id])===filters.status) &&
     (!filters.favorite||w.favorite));

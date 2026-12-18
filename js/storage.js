@@ -1,14 +1,15 @@
-import {CATEGORIES,normalizeWord,uid} from './vocabulary.js';
+import {CATEGORIES,normalizeWord,norm,uid} from './vocabulary.js';
 import {rebuildProgress,dayKey,MODES} from './progress.js';
 export const VERSION=1;
+export const SEED_EDITION=2;
 export const STORAGE_KEY='my-english:state';
-export const defaultSettings=()=>({theme:'light',dailyGoal:10,defaultCount:20,showIPA:true,showExamples:true,autoSpeech:false,speechRate:1,voice:'',targetDate:'2027-03-16',targetWords:500});
+export const defaultSettings=()=>({theme:'light',dailyGoal:10,defaultCount:20,showIPA:true,showPronunciation:true,showExamples:true,autoSpeech:false,speechRate:1,voice:'',targetDate:'2027-03-16',targetWords:500});
 const int=(v,f,min,max)=>Number.isInteger(Number(v))&&Number(v)>=min&&Number(v)<=max?Number(v):f;
 export function normalizeSettings(raw={}){
   const d=defaultSettings();
-  return {theme:raw.theme==='dark'?'dark':'light',dailyGoal:int(raw.dailyGoal,10,1,1000),defaultCount:int(raw.defaultCount,20,1,10000),showIPA:raw.showIPA!==false,showExamples:raw.showExamples!==false,autoSpeech:raw.autoSpeech===true,speechRate:raw.speechRate===0.7?0.7:1,voice:typeof raw.voice==='string'?raw.voice:'',targetDate:typeof raw.targetDate==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(raw.targetDate)&&!Number.isNaN(Date.parse(raw.targetDate))?raw.targetDate:d.targetDate,targetWords:int(raw.targetWords,500,1,100000)};
+  return {theme:raw.theme==='dark'?'dark':'light',dailyGoal:int(raw.dailyGoal,10,1,1000),defaultCount:int(raw.defaultCount,20,1,10000),showIPA:raw.showIPA!==false,showPronunciation:raw.showPronunciation!==false,showExamples:raw.showExamples!==false,autoSpeech:raw.autoSpeech===true,speechRate:raw.speechRate===0.7?0.7:1,voice:typeof raw.voice==='string'?raw.voice:'',targetDate:typeof raw.targetDate==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(raw.targetDate)&&!Number.isNaN(Date.parse(raw.targetDate))?raw.targetDate:d.targetDate,targetWords:int(raw.targetWords,500,1,100000)};
 }
-export const emptyState=()=>({version:VERSION,words:[],categories:[...CATEGORIES],settings:defaultSettings(),answers:[],progress:{},sessions:[]});
+export const emptyState=()=>({version:VERSION,seedEdition:SEED_EDITION,words:[],categories:[...CATEGORIES],settings:defaultSettings(),answers:[],progress:{},sessions:[]});
 function migrate(raw){
   if(!raw||typeof raw!=='object')throw Error('Некорректная структура данных.');
   const version=raw.version??0;
@@ -32,7 +33,36 @@ export function validateBackup(raw){
     const stats=answers.filter(a=>a.sessionId===s.id);
     return {id:s.id,mode:s.mode,startedAt:s.startedAt,endedAt:s.endedAt||s.startedAt,planned:int(s.planned,stats.length,0,1000000),answered:stats.length,correct:stats.filter(a=>a.result==='correct').length,hard:stats.filter(a=>a.result==='hard').length,wrong:stats.filter(a=>a.result==='wrong'||a.result==='typo').length,duration:Number.isFinite(s.duration)&&s.duration>=0?s.duration:0,finished:s.finished===true};
   });
-  return {version:VERSION,words,categories:[...new Set([...raw.categories.filter(c=>typeof c==='string'&&c.trim()).map(c=>c.trim()),...words.map(w=>w.category)])],settings:normalizeSettings(raw.settings),answers,progress:rebuildProgress(answers),sessions};
+  return {version:VERSION,seedEdition:int(raw.seedEdition,1,1,SEED_EDITION),words,categories:[...new Set([...raw.categories.filter(c=>typeof c==='string'&&c.trim()).map(c=>c.trim()),...words.map(w=>w.category)])],settings:normalizeSettings(raw.settings),answers,progress:rebuildProgress(answers),sessions};
+}
+// English homographs can have distinct lexical entries, notably modal may vs month May.
+const seedKey=word=>{
+  const english=norm(word.english);
+  if(english==='may')return english+(word.category==='Месяцы'||norm(word.russian).split(/[;,]/).some(v=>v.trim()==='май')?'|month':'|modal');
+  return english;
+};
+export function mergeStarterEdition(state,rawSeed){
+  if(state.seedEdition>=SEED_EDITION)return;
+  if(!Array.isArray(rawSeed)||!rawSeed.some(w=>w.introducedIn===SEED_EDITION))throw Error('Новая версия словаря ещё не загружена');
+  const catalog=new Map(rawSeed.map(w=>[seedKey(w),w]));
+  const usedIds=new Set(state.words.map(w=>w.id));
+  const present=new Set(state.words.map(seedKey));
+  // Only backfill missing pronunciation; existing text, IDs and history stay unchanged.
+  for(const w of state.words){
+    const starter=catalog.get(seedKey(w));
+    if(starter&&(!w.ipa||w.ipa===starter.ipa)){
+      if(!w.pronunciationRu)w.pronunciationRu=String(starter.pronunciationRu||'');
+      if(!w.pronunciationNote)w.pronunciationNote=String(starter.pronunciationNote||'');
+    }
+  }
+  for(const starter of rawSeed){
+    if(starter.introducedIn!==SEED_EDITION||present.has(seedKey(starter)))continue;
+    // Import only the new edition, never resurrect deleted original starter words.
+    const w=normalizeWord({...starter,id:usedIds.has(starter.id)?uid():starter.id});
+    state.words.push(w);usedIds.add(w.id);present.add(seedKey(w));
+  }
+  state.categories=[...new Set([...state.categories,...state.words.map(w=>w.category)])];
+  state.seedEdition=SEED_EDITION;
 }
 // One atomic snapshot prevents separate collections from falling out of sync.
 // A future adapter can expose exactly the same read/write interface.
@@ -46,8 +76,19 @@ export class Store{
   constructor(adapter,onError=()=>{}){this.adapter=adapter;this.onError=onError;this.state=emptyState();this.canSave=true}
   async init(seedLoader){
     let saved;
-    try{saved=this.adapter.read();if(saved!==null){this.state=validateBackup(saved);return this.state}}
+    try{saved=this.adapter.read();if(saved!==null)this.state=validateBackup(saved)}
     catch(e){this.canSave=false;this.onError('Сохранённые данные не удалось прочитать. Они не перезаписаны. Экспортируйте исходную копию в настройках или восстановите резервную копию. '+e.message);return this.state}
+    if(saved!==null){
+      if(this.state.seedEdition<SEED_EDITION){
+        try{
+          // Respect an intentionally emptied legacy dictionary.
+          if(this.state.words.length)mergeStarterEdition(this.state,await seedLoader());
+          else this.state.seedEdition=SEED_EDITION;
+          this.save();
+        }catch(e){this.onError('Обновление словаря пока недоступно. Ваши слова и прогресс сохранены; обновите страницу позже. '+e.message)}
+      }
+      return this.state;
+    }
     try{
       this.state.words=(await seedLoader()).map(w=>normalizeWord(w));
       this.state.categories=[...new Set([...this.state.categories,...this.state.words.map(w=>w.category)])];

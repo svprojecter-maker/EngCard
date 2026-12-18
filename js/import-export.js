@@ -15,7 +15,7 @@ export function parseDelimited(text,delimiter){
   if(quoted)throw Error('Не закрыта кавычка в CSV.');
   row.push(field);if(row.some(x=>x.trim()))rows.push(row);return rows;
 }
-const ALIASES={english:['english','en','word','английский','слово','английское слово'],russian:['russian','ru','translation','перевод','русский'],ipa:['ipa','transcription','транскрипция'],pos:['pos','part of speech','часть речи'],category:['category','категория'],level:['level','уровень'],example:['example','пример'],exampleRu:['exampleru','example ru','перевод примера'],alternatives:['alternatives','альтернативы'],note:['note','примечание']};
+const ALIASES={english:['english','en','word','английский','слово','английское слово'],russian:['russian','ru','translation','перевод','русский'],ipa:['ipa','transcription','транскрипция'],pronunciationRu:['pronunciationru','pronunciation ru','произношение','транслит','русская транскрипция'],pronunciationNote:['pronunciationnote','подсказка по произношению'],pos:['pos','partofspeech','part of speech','часть речи'],category:['category','категория'],level:['level','уровень'],example:['example','exampleen','пример'],exampleRu:['exampleru','example ru','перевод примера'],alternatives:['alternatives','acceptedanswers','альтернативы'],note:['note','notes','примечание']};
 export function guessMapping(headers){
   return Object.fromEntries(FIELDS.map(k=>[k,headers.findIndex(h=>[...ALIASES[k],norm(LABELS[k])].includes(norm(h)))]));
 }

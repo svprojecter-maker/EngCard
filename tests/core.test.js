@@ -11,10 +11,10 @@ const seed=JSON.parse(readFileSync(new URL('../data/vocabulary.json',import.meta
 const words=seed.map(w=>normalizeWord(w));
 const memory=()=>{const data=new Map();return {getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v)}};
 const answer=(mode,result,day,wordId=words[0].id)=>({mode,result,day,at:day+'T10:00:00',wordId,sessionMode:mode,sessionId:'test'});
-test('150 distinct complete starter records in 13 categories',()=>{
-  assert.equal(seed.length,150);assert.equal(new Set(words.map(duplicateKey)).size,150);assert.equal(new Set(words.map(w=>w.id)).size,150);
-  assert.deepEqual([...new Set(words.map(w=>w.category))],CATEGORIES);
-  for(const w of words)for(const k of ['english','russian','ipa','pos','category','level','example','exampleRu'])assert.ok(w[k]);
+test('249 distinct complete starter records in 17 categories',()=>{
+  assert.equal(seed.length,249);assert.equal(new Set(words.map(duplicateKey)).size,249);assert.equal(new Set(words.map(w=>w.id)).size,249);
+  assert.deepEqual([...new Set(words.map(w=>w.category))].sort(),[...CATEGORIES].sort());
+  for(const w of words)for(const k of ['english','russian','ipa','pronunciationRu','pos','category','level','example','exampleRu'])assert.ok(w[k]);
 });
 test('normalization, variants, spacing and typo are distinct',()=>{
   const w=normalizeWord({english:'hand luggage',russian:'ручная кладь',alternatives:'carry-on baggage; cabin bag'});
@@ -60,7 +60,7 @@ test('reload preserves edits, learned progress and an intentionally empty dictio
 test('corrupt storage remains untouched and quota errors are reported',async()=>{
   const mem=memory(),messages=[];mem.setItem(STORAGE_KEY,'oops');const s=new Store(new LocalAdapter(mem),x=>messages.push(x));
   await s.init(async()=>seed);assert.equal(s.canSave,false);assert.equal(s.save(),false);assert.equal(mem.getItem(STORAGE_KEY),'oops');assert.ok(messages.length);
-  const failing=new Store(new LocalAdapter({getItem:()=>null,setItem(){throw Error('quota')}}),x=>messages.push(x));await failing.init(async()=>seed);assert.equal(failing.state.words.length,150);assert.match(messages.at(-1),/сохранить/);
+  const failing=new Store(new LocalAdapter({getItem:()=>null,setItem(){throw Error('quota')}}),x=>messages.push(x));await failing.init(async()=>seed);assert.equal(failing.state.words.length,249);assert.match(messages.at(-1),/сохранить/);
 });
 test('backup restore validates, preserves settings and reconstructs answer progress',()=>{
   const s=emptyState();s.words=words.slice(0,2);s.settings.theme='dark';s.answers=[answer('enru','correct','2027-01-01')];s.sessions=[{id:'test',mode:'enru',startedAt:'2027-01-01T10:00:00',duration:1000,finished:true}];
@@ -79,7 +79,51 @@ test('CSV quoting, TSV with no header, JSON and import skip/update',()=>{
 });
 test('search/filter/sort and statistics are computed from actual results',()=>{
   const s=emptyState();s.words=words;s.answers=[answer('enru','correct','2027-01-01'),answer('write','wrong','2027-01-01',words[1].id)];s.progress={[words[0].id]:updateProgress(null,s.answers[0]),[words[1].id]:updateProgress(null,s.answers[1])};
-  const m=metrics(s,new Date('2027-01-01T12:00:00'));assert.equal(m.accuracy,50);assert.equal(m.todayStudied,2);assert.equal(m.todayNew,2);assert.equal(m.counts.new,148);
-  assert.equal(dailySeries(s.answers,14,new Date('2027-01-01T12:00:00')).at(-1).count,2);assert.equal(byCategory(s).reduce((n,x)=>n+x.total,0),150);assert.equal(byMode(s.answers).find(x=>x.mode==='write').percent,0);
+  const m=metrics(s,new Date('2027-01-01T12:00:00'));assert.equal(m.accuracy,50);assert.equal(m.todayStudied,2);assert.equal(m.todayNew,2);assert.equal(m.counts.new,247);
+  assert.equal(dailySeries(s.answers,14,new Date('2027-01-01T12:00:00')).at(-1).count,2);assert.equal(byCategory(s).reduce((n,x)=>n+x.total,0),249);assert.equal(byMode(s.answers).find(x=>x.mode==='write').percent,0);
   const filtered=searchVocabulary(words,{q:'паспорт',category:'Аэропорт',sort:'alphabet'},s.progress,statusOf);assert.equal(filtered[0].english,'passport');
+});
+
+test('the calendar, numbers and all modal constructions are present',()=>{
+  assert.deepEqual(words.filter(w=>w.category==='Числительные').map(w=>w.english),['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty']);
+  assert.equal(words.filter(w=>w.category==='Дни недели').length,7);
+  assert.equal(words.filter(w=>w.category==='Месяцы').length,12);
+  assert.equal(words.filter(w=>w.category==='Модальные глаголы и конструкции').length,14);
+  assert.equal(words.filter(w=>w.english.toLowerCase()==='may').length,2);
+});
+test('old dictionary is upgraded once, preserving answers, custom words, edited words and deletions',async()=>{
+  const mem=memory(), adapter=new LocalAdapter(mem), original=emptyState();
+  delete original.seedEdition;
+  original.words=seed.filter(w=>w.introducedIn===1&&w.english!=='be').map(({pronunciationRu,pronunciationNote,...w})=>normalizeWord(w));
+  const have=original.words.find(w=>w.english==='have');have.note='Моя запись';
+  original.answers=[answer('write','wrong','2027-01-01',have.id)];
+  const custom=normalizeWord({english:'one',russian:'один; единица',note:'Моя карточка'});
+  original.words.push(custom);adapter.write(original);
+  let s=new Store(adapter);await s.init(async()=>seed);
+  assert.equal(s.state.seedEdition,2);
+  assert.ok(!s.state.words.some(w=>w.english==='be'));
+  assert.equal(s.state.words.find(w=>w.id===have.id).note,'Моя запись');
+  assert.ok(s.state.words.find(w=>w.id===have.id).pronunciationRu);
+  assert.equal(s.state.answers.length,1);assert.equal(s.state.progress[have.id].wrong,1);
+  assert.equal(s.state.words.filter(w=>w.english==='one').length,1);
+  assert.ok(s.state.words.some(w=>w.id===custom.id));
+  assert.equal(s.state.words.filter(w=>w.english.toLowerCase()==='may').length,2);
+  assert.ok(s.state.words.some(w=>w.english==='twenty'));
+  s.state.words=s.state.words.filter(w=>w.english!=='twenty');s.save();
+  s=new Store(adapter);await s.init(async()=>{throw Error('already upgraded')});
+  assert.ok(!s.state.words.some(w=>w.english==='twenty'));
+});
+test('a legacy intentionally empty dictionary is not repopulated',async()=>{
+  const mem=memory(),adapter=new LocalAdapter(mem),legacy=emptyState();
+  delete legacy.seedEdition;adapter.write(legacy);
+  const s=new Store(adapter);await s.init(async()=>seed);
+  assert.equal(s.state.words.length,0);assert.equal(s.state.seedEdition,2);
+});
+test('Cyrillic pronunciation survives CSV import and backup',()=>{
+  const w=normalizeWord({english:'water',russian:'вода',ipa:'/ˈwɔːtə/',pronunciationRu:'уо́тэ',pronunciationNote:'Начальный /w/ не «в».'});
+  const parsed=parseImport(toCSV([w]));const entry=previewImport(parsed,parsed.mapping,[])[0];
+  assert.equal(entry.word.pronunciationRu,w.pronunciationRu);assert.equal(entry.word.pronunciationNote,w.pronunciationNote);
+  const state=emptyState();state.words=[w];assert.equal(validateBackup(state).words[0].pronunciationRu,w.pronunciationRu);
+  const fromLibrary=parseImport(JSON.stringify([{english:'two',translation:'два',pronunciationRu:'ту',exampleEn:'Two tickets, please.',exampleRu:'Два билета, пожалуйста.'}]));
+  assert.equal(previewImport(fromLibrary,fromLibrary.mapping,[])[0].word.pronunciationRu,'ту');
 });

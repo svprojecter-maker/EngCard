@@ -10,8 +10,11 @@
     "example": "I want to be here.",
     "exampleRu": "Я хочу быть здесь.",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Базовая форма; I am, you/we/they are, he/she/it is.",
+    "favorite": false,
+    "pronunciationRu": "би",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-002",
@@ -25,7 +28,10 @@
     "exampleRu": "У меня есть бронь.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "хэв",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э»; /h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-003",
@@ -39,7 +45,10 @@
     "exampleRu": "Что мы можем сделать сегодня?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ду",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-004",
@@ -53,7 +62,10 @@
     "exampleRu": "Пойдём на пляж.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "гоу",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-005",
@@ -67,7 +79,10 @@
     "exampleRu": "Можете подойти сюда?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "кам",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-006",
@@ -81,7 +96,10 @@
     "exampleRu": "Как нам туда добраться?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "гэт",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-007",
@@ -94,8 +112,11 @@
     "example": "I want some water.",
     "exampleRu": "Я хочу воды.",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Перед следующим глаголом: want to + глагол.",
+    "favorite": false,
+    "pronunciationRu": "уонт",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в».",
+    "introducedIn": 1
   },
   {
     "id": "travel-008",
@@ -108,8 +129,11 @@
     "example": "We need two towels.",
     "exampleRu": "Нам нужны два полотенца.",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Перед следующим глаголом: need to + глагол.",
+    "favorite": false,
+    "pronunciationRu": "нид",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-009",
@@ -123,7 +147,10 @@
     "exampleRu": "Мне нравится этот отель.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "лайк",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-010",
@@ -137,7 +164,10 @@
     "exampleRu": "Вы знаете дорогу?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ноу",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-011",
@@ -151,7 +181,10 @@
     "exampleRu": "Я не понимаю.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "андэстэ́нд",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-012",
@@ -165,7 +198,10 @@
     "exampleRu": "Вы говорите по-английски?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "спик",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-013",
@@ -179,7 +215,10 @@
     "exampleRu": "Можете сказать это ещё раз?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "сэй",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-014",
@@ -193,7 +232,10 @@
     "exampleRu": "Могу я задать вопрос?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "аск",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-015",
@@ -207,7 +249,10 @@
     "exampleRu": "Пожалуйста, скажите мне цену.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "тэл",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-016",
@@ -221,7 +266,10 @@
     "exampleRu": "Могу я взять эту сумку?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "тэйк",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-017",
@@ -235,7 +283,10 @@
     "exampleRu": "Дайте мне меню, пожалуйста.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "гив",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-018",
@@ -249,7 +300,10 @@
     "exampleRu": "Можете приготовить коктейль?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "мэйк",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-019",
@@ -263,7 +317,10 @@
     "exampleRu": "Где купить билеты?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "бай",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-020",
@@ -277,7 +334,10 @@
     "exampleRu": "Могу оплатить картой?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "пэй",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-021",
@@ -291,7 +351,10 @@
     "exampleRu": "Мы можем подождать здесь.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "уэйт",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в».",
+    "introducedIn": 1
   },
   {
     "id": "travel-022",
@@ -305,7 +368,10 @@
     "exampleRu": "Я не могу найти паспорт.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "файнд",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-023",
@@ -319,7 +385,10 @@
     "exampleRu": "Можете мне помочь?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "хэлп",
+    "pronunciationNote": "/h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-024",
@@ -334,8 +403,11 @@
     "alternatives": [
       "reserve"
     ],
-    "note": "",
-    "favorite": false
+    "note": "В путешествии: бронировать. Как существительное book — книга.",
+    "favorite": false,
+    "pronunciationRu": "бук",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-025",
@@ -349,7 +421,10 @@
     "exampleRu": "Можем мы сейчас заказать?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "о́дэ",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-026",
@@ -363,7 +438,10 @@
     "exampleRu": "Что это?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "уот",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в».",
+    "introducedIn": 1
   },
   {
     "id": "travel-027",
@@ -376,8 +454,11 @@
     "example": "Where is the restaurant?",
     "exampleRu": "Где ресторан?",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Вопрос: Where is...? / Where can we...?",
+    "favorite": false,
+    "pronunciationRu": "уэа",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-028",
@@ -391,7 +472,10 @@
     "exampleRu": "Когда это начинается?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "уэн",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в».",
+    "introducedIn": 1
   },
   {
     "id": "travel-029",
@@ -405,7 +489,10 @@
     "exampleRu": "Кто может нам помочь?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ху",
+    "pronunciationNote": "/h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-030",
@@ -419,7 +506,10 @@
     "exampleRu": "Почему закрыто?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "уай",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в».",
+    "introducedIn": 1
   },
   {
     "id": "travel-031",
@@ -433,7 +523,10 @@
     "exampleRu": "Как это работает?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "хау",
+    "pronunciationNote": "/h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-032",
@@ -445,9 +538,14 @@
     "level": "A1",
     "example": "How much is this?",
     "exampleRu": "Сколько это стоит?",
-    "alternatives": [],
-    "note": "",
-    "favorite": false
+    "alternatives": [
+      "how much is it"
+    ],
+    "note": "Для цены: How much is...? / How much does it cost?",
+    "favorite": false,
+    "pronunciationRu": "хау мач",
+    "pronunciationNote": "/h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-033",
@@ -461,7 +559,10 @@
     "exampleRu": "Сколько там человек?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "хау мэ́ни",
+    "pronunciationNote": "/h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-034",
@@ -475,7 +576,10 @@
     "exampleRu": "Здравствуйте, как дела?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "хэло́у",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально; /h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-035",
@@ -489,7 +593,10 @@
     "exampleRu": "Доброе утро, можем заселиться?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "гуд мо́нинг",
+    "pronunciationNote": "/ŋ/ — носовой звук без отдельного «г», если /ɡ/ нет.",
+    "introducedIn": 1
   },
   {
     "id": "travel-036",
@@ -503,7 +610,10 @@
     "exampleRu": "Два кофе, пожалуйста.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "плиз",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-037",
@@ -519,7 +629,10 @@
       "thanks"
     ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "сэ́нк ю",
+    "pronunciationNote": "/θ/ — язык между зубами, выдох без голоса; «с» лишь подсказка; /ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет; /æ/ — открытый звук между «а» и «э».",
+    "introducedIn": 1
   },
   {
     "id": "travel-038",
@@ -533,7 +646,10 @@
     "exampleRu": "Пожалуйста!",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "йо уэ́лкэм",
+    "pronunciationNote": "/w/ — округлить губы и быстро перейти к гласному; не «в»; /ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-039",
@@ -547,7 +663,10 @@
     "exampleRu": "Извините, где лифт?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "икскью́з ми",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-040",
@@ -561,7 +680,10 @@
     "exampleRu": "Извините, я опоздал.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "со́ри",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-041",
@@ -575,7 +697,10 @@
     "exampleRu": "Да, всё верно.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "йес",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-042",
@@ -589,7 +714,10 @@
     "exampleRu": "Нет, спасибо.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ноу",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-043",
@@ -603,7 +731,10 @@
     "exampleRu": "Конечно, без проблем.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "эв ко́с",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-044",
@@ -617,7 +748,10 @@
     "exampleRu": "Не могли бы вы повторить, пожалуйста?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "куд ю рипи́т зэт",
+    "pronunciationNote": "/ð/ — язык слегка между зубами, с голосом; «з» лишь приближение; /æ/ — открытый звук между «а» и «э».",
+    "introducedIn": 1
   },
   {
     "id": "travel-045",
@@ -631,7 +765,10 @@
     "exampleRu": "Извините, я не знаю.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ай доунт ноу",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-046",
@@ -645,7 +782,10 @@
     "exampleRu": "Мы в аэропорту.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "э́апот",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-047",
@@ -659,7 +799,10 @@
     "exampleRu": "Вот мой паспорт.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "па́спот",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-048",
@@ -673,7 +816,10 @@
     "exampleRu": "Где мой посадочный талон?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "бо́динг пас",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет.",
+    "introducedIn": 1
   },
   {
     "id": "travel-049",
@@ -687,7 +833,10 @@
     "exampleRu": "Где стойка регистрации?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "чэ́к-ин дэск",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-050",
@@ -700,8 +849,11 @@
     "example": "What time is departure?",
     "exampleRu": "Во сколько вылет?",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Не путай с department (отдел).",
+    "favorite": false,
+    "pronunciationRu": "дипа́чэ",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-051",
@@ -715,7 +867,10 @@
     "exampleRu": "Где зал прилёта?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "эра́йвэл",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-052",
@@ -729,7 +884,10 @@
     "exampleRu": "Какой выход нам нужен?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "гэйт",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-053",
@@ -743,7 +901,10 @@
     "exampleRu": "Нам нужно пройти досмотр.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "сикью́эрэти чэк",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-054",
@@ -756,8 +917,11 @@
     "example": "Where is the transfer desk?",
     "exampleRu": "Где стойка трансфера?",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "В этой карточке существительное; ударение в глаголе может отличаться.",
+    "favorite": false,
+    "pronunciationRu": "трэ́нсфэ",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э»; /ɜː/ — долгий центральный гласный, без «й» и конечного «р».",
+    "introducedIn": 1
   },
   {
     "id": "travel-055",
@@ -771,7 +935,10 @@
     "exampleRu": "Задержка на два часа.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "дилэ́й",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-056",
@@ -785,7 +952,10 @@
     "exampleRu": "Наш рейс в Мале.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "флайт",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-057",
@@ -799,7 +969,10 @@
     "exampleRu": "Самолёт готов.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "плэйн",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-058",
@@ -812,8 +985,11 @@
     "example": "Can I change my seat?",
     "exampleRu": "Могу я поменять место?",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Seat — место в самолёте; sit — сидеть.",
+    "favorite": false,
+    "pronunciationRu": "сит",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-059",
@@ -827,7 +1003,10 @@
     "exampleRu": "Я хотел бы место у окна.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "уи́ндоу сит",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-060",
@@ -840,8 +1019,11 @@
     "example": "Is there an aisle seat?",
     "exampleRu": "Есть место у прохода?",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Буква s в aisle не произносится.",
+    "favorite": false,
+    "pronunciationRu": "айл сит",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-061",
@@ -856,8 +1038,11 @@
     "alternatives": [
       "baggage"
     ],
-    "note": "",
-    "favorite": false
+    "note": "Неисчисляемое: two suitcases / two bags, а не two luggages.",
+    "favorite": false,
+    "pronunciationRu": "ла́гидж",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-062",
@@ -871,7 +1056,10 @@
     "exampleRu": "Это мой чемодан.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "су́ткэйс",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-063",
@@ -887,7 +1075,10 @@
       "carry-on baggage"
     ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "хэнд ла́гидж",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э»; /h/ — лёгкий выдох, не грубое «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-064",
@@ -901,7 +1092,10 @@
     "exampleRu": "У нас стыковочный рейс.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "кэнэ́ктинг флайт",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-065",
@@ -915,7 +1109,10 @@
     "exampleRu": "Где выдача багажа?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "бэ́гидж клэйм",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э».",
+    "introducedIn": 1
   },
   {
     "id": "travel-066",
@@ -929,7 +1126,10 @@
     "exampleRu": "Мы едем в отель.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "хоутэ́л",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге; /h/ — лёгкий выдох, не грубое «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-067",
@@ -945,7 +1145,10 @@
       "booking"
     ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "рэзэвэ́йшэн",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-068",
@@ -958,8 +1161,11 @@
     "example": "Is our room ready?",
     "exampleRu": "Наш номер готов?",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Гостиничный номер — room, а number — число или номер как идентификатор.",
+    "favorite": false,
+    "pronunciationRu": "рум",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-069",
@@ -973,7 +1179,10 @@
     "exampleRu": "Мы забронировали пляжную виллу.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ви́лэ",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-070",
@@ -985,9 +1194,14 @@
     "level": "A2",
     "example": "Please call reception.",
     "exampleRu": "Позвоните на ресепшен, пожалуйста.",
-    "alternatives": [],
+    "alternatives": [
+      "front desk"
+    ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "рисэ́пшэн",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-071",
@@ -1001,7 +1215,10 @@
     "exampleRu": "Можем заселиться сейчас?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "чэк ин",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-072",
@@ -1015,7 +1232,10 @@
     "exampleRu": "Когда нам выселяться?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "чэк аут",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-073",
@@ -1029,7 +1249,10 @@
     "exampleRu": "Вот ключ от вашего номера.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ки",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-074",
@@ -1043,7 +1266,10 @@
     "exampleRu": "Можно нам чистые полотенца?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "та́уэл",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-075",
@@ -1055,9 +1281,15 @@
     "level": "A2",
     "example": "The air conditioning isn't working.",
     "exampleRu": "Кондиционер не работает.",
-    "alternatives": [],
+    "alternatives": [
+      "air-conditioning",
+      "AC"
+    ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "э́а кэнди́шэнинг",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-076",
@@ -1071,7 +1303,10 @@
     "exampleRu": "Где бассейн?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "суи́минг пул",
+    "pronunciationNote": "/w/ — округлить губы и быстро перейти к гласному; не «в»; /ŋ/ — носовой звук без отдельного «г», если /ɡ/ нет.",
+    "introducedIn": 1
   },
   {
     "id": "travel-077",
@@ -1083,9 +1318,14 @@
     "level": "A2",
     "example": "Is it all inclusive?",
     "exampleRu": "Это входит в «всё включено»?",
-    "alternatives": [],
+    "alternatives": [
+      "all-inclusive"
+    ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ол инклу́сив",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-078",
@@ -1099,7 +1339,10 @@
     "exampleRu": "Можно вызвать уборку?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ха́ускипинг",
+    "pronunciationNote": "/ŋ/ — носовой звук без отдельного «г», если /ɡ/ нет; /h/ — лёгкий выдох, не грубое «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-079",
@@ -1113,7 +1356,10 @@
     "exampleRu": "Можно посмотреть меню?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "мэ́нью",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-080",
@@ -1127,7 +1373,10 @@
     "exampleRu": "Во сколько завтрак?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "брэ́кфэст",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-081",
@@ -1141,7 +1390,10 @@
     "exampleRu": "Давай пообедаем.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ланч",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-082",
@@ -1155,7 +1407,10 @@
     "exampleRu": "Мы забронировали ужин на двоих.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ди́нэ",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-083",
@@ -1168,8 +1423,11 @@
     "example": "Still water, please.",
     "exampleRu": "Воду без газа, пожалуйста.",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Не начинай со звука [в]. Округли губы и сразу переходи к гласному.",
+    "favorite": false,
+    "pronunciationRu": "уо́тэ",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-084",
@@ -1183,7 +1441,10 @@
     "exampleRu": "Хотите напиток?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "дринк",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет.",
+    "introducedIn": 1
   },
   {
     "id": "travel-085",
@@ -1197,7 +1458,10 @@
     "exampleRu": "Можете порекомендовать коктейль?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ко́ктэйл",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-086",
@@ -1211,7 +1475,10 @@
     "exampleRu": "Без льда, пожалуйста.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "айс",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-087",
@@ -1225,7 +1492,10 @@
     "exampleRu": "Этот напиток сладкий?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "суит",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в».",
+    "introducedIn": 1
   },
   {
     "id": "travel-088",
@@ -1239,7 +1509,10 @@
     "exampleRu": "Это блюдо острое?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "спа́йси",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-089",
@@ -1253,7 +1526,10 @@
     "exampleRu": "Я хотел бы рыбу.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "фиш",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-090",
@@ -1267,7 +1543,10 @@
     "exampleRu": "У вас есть курица?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "чи́кин",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-091",
@@ -1281,7 +1560,10 @@
     "exampleRu": "Можно мне овощей?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "вэ́джтэбэлз",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-092",
@@ -1297,7 +1579,10 @@
       "check"
     ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "бил",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-093",
@@ -1311,7 +1596,10 @@
     "exampleRu": "Этот напиток включён?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "инклу́дид",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-094",
@@ -1325,7 +1613,10 @@
     "exampleRu": "Мне нужны деньги.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ма́ни",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-095",
@@ -1339,7 +1630,10 @@
     "exampleRu": "Могу оплатить наличными?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "кэш",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э».",
+    "introducedIn": 1
   },
   {
     "id": "travel-096",
@@ -1353,7 +1647,10 @@
     "exampleRu": "Вы принимаете карты?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "кад",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-097",
@@ -1367,7 +1664,10 @@
     "exampleRu": "Какая цена?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "прайс",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-098",
@@ -1381,7 +1681,10 @@
     "exampleRu": "Сколько это стоит?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "кост",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-099",
@@ -1394,8 +1697,11 @@
     "example": "Can I have a receipt?",
     "exampleRu": "Можно чек?",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Буква p не произносится. Не путай с reception.",
+    "favorite": false,
+    "pronunciationRu": "риси́т",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-100",
@@ -1408,8 +1714,11 @@
     "example": "Keep the change.",
     "exampleRu": "Оставьте сдачу себе.",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Change clothes — переодеваться; change также значит сдача.",
+    "favorite": false,
+    "pronunciationRu": "чэйндж",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-101",
@@ -1422,8 +1731,11 @@
     "example": "Can I get a refund?",
     "exampleRu": "Могу получить возврат?",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Здесь существительное: возврат денег. У глагола refund возможно другое ударение.",
+    "favorite": false,
+    "pronunciationRu": "ри́фанд",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-102",
@@ -1437,7 +1749,10 @@
     "exampleRu": "Какой обменный курс?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "иксчэ́йндж рэйт",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-103",
@@ -1451,7 +1766,10 @@
     "exampleRu": "Можем поехать сегодня?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "тэдэ́й",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-104",
@@ -1465,7 +1783,10 @@
     "exampleRu": "До завтра.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "тэмо́роу",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-105",
@@ -1479,7 +1800,10 @@
     "exampleRu": "Можем отправиться сейчас?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "нау",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-106",
@@ -1493,7 +1817,10 @@
     "exampleRu": "Я вернусь позже.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "лэ́йтэ",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-107",
@@ -1507,7 +1834,10 @@
     "exampleRu": "Это занимает один час.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "а́уэ",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-108",
@@ -1521,7 +1851,10 @@
     "exampleRu": "Подождите минуту, пожалуйста.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ми́нит",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-109",
@@ -1535,7 +1868,10 @@
     "exampleRu": "Поверните здесь налево.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "лэфт",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-110",
@@ -1549,7 +1885,10 @@
     "exampleRu": "Поверните направо у бара.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "райт",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-111",
@@ -1561,9 +1900,14 @@
     "level": "A1",
     "example": "Go straight ahead.",
     "exampleRu": "Идите прямо.",
-    "alternatives": [],
+    "alternatives": [
+      "straight on"
+    ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "стрэйт эхэ́д",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально; /h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 1
   },
   {
     "id": "travel-112",
@@ -1577,7 +1921,10 @@
     "exampleRu": "Пляж рядом?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ниа",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-113",
@@ -1591,7 +1938,10 @@
     "exampleRu": "Можете вызвать такси?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "тэ́кси",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э».",
+    "introducedIn": 1
   },
   {
     "id": "travel-114",
@@ -1605,7 +1955,10 @@
     "exampleRu": "Где автобусная остановка?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "бас",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-115",
@@ -1619,7 +1972,10 @@
     "exampleRu": "Катер отправляется в девять.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "боут",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-116",
@@ -1633,7 +1989,10 @@
     "exampleRu": "Мы едем на скоростном катере.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "спи́дбоут",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-117",
@@ -1647,7 +2006,10 @@
     "exampleRu": "Два билета, пожалуйста.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "ти́кит",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-118",
@@ -1661,7 +2023,10 @@
     "exampleRu": "Где вокзал?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "стэ́йшэн",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-119",
@@ -1675,7 +2040,10 @@
     "exampleRu": "Наш водитель ждёт.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "дра́йвэ",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-120",
@@ -1689,7 +2057,10 @@
     "exampleRu": "Это наша остановка?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "стоп",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-121",
@@ -1703,7 +2074,10 @@
     "exampleRu": "Куда вы направляетесь?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "дэстинэ́йшэн",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-122",
@@ -1717,7 +2091,10 @@
     "exampleRu": "Пойдём на пляж.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "бич",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-123",
@@ -1731,7 +2108,10 @@
     "exampleRu": "Море тёплое?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "си",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-124",
@@ -1745,7 +2125,10 @@
     "exampleRu": "Песок белый.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "сэнд",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э».",
+    "introducedIn": 1
   },
   {
     "id": "travel-125",
@@ -1759,7 +2142,10 @@
     "exampleRu": "Есть домашний риф?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "риф",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-126",
@@ -1775,7 +2161,10 @@
       "snorkeling"
     ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "сно́кэлинг",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-127",
@@ -1789,7 +2178,10 @@
     "exampleRu": "У вас есть дайвинг?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "да́йвинг",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет.",
+    "introducedIn": 1
   },
   {
     "id": "travel-128",
@@ -1803,7 +2195,10 @@
     "exampleRu": "Можно арендовать маску?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "маск",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-129",
@@ -1817,7 +2212,10 @@
     "exampleRu": "Мне нужны ласты.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "финз",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-130",
@@ -1831,7 +2229,10 @@
     "exampleRu": "Во сколько закат?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "са́нсэт",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-131",
@@ -1847,7 +2248,10 @@
       "sunscreen"
     ],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "сан крим",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-132",
@@ -1861,7 +2265,10 @@
     "exampleRu": "Сколько длится поездка?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "трип",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-133",
@@ -1875,7 +2282,10 @@
     "exampleRu": "Экскурсия доступна завтра?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "туа",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-134",
@@ -1889,7 +2299,10 @@
     "exampleRu": "Наш гид говорит по-английски.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "гайд",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-135",
@@ -1903,7 +2316,10 @@
     "exampleRu": "Вы предлагаете рыбалку?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "фи́шинг",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет.",
+    "introducedIn": 1
   },
   {
     "id": "travel-136",
@@ -1917,7 +2333,10 @@
     "exampleRu": "Здесь можно увидеть черепах?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "тэ́тэл",
+    "pronunciationNote": "/ɜː/ — долгий центральный гласный, без «й» и конечного «р»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-137",
@@ -1931,7 +2350,10 @@
     "exampleRu": "Снаряжение включено?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "икуи́пмэнт",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-138",
@@ -1945,7 +2367,10 @@
     "exampleRu": "А если погода будет плохой?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "уэ́зэ",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в»; /ð/ — язык между зубами, с голосом; «з» лишь подсказка; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-139",
@@ -1959,7 +2384,10 @@
     "exampleRu": "Можем отменить поездку?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "кэ́нсэл",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э»; /ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-140",
@@ -1973,7 +2401,10 @@
     "exampleRu": "Эта экскурсия доступна?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "эвэ́йлэбэл",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-141",
@@ -1987,7 +2418,10 @@
     "exampleRu": "Мне нужен врач.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "до́ктэ",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-142",
@@ -2001,7 +2435,10 @@
     "exampleRu": "Где аптека?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "фа́мэси",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-143",
@@ -2014,8 +2451,11 @@
     "example": "I need my medicine.",
     "exampleRu": "Мне нужно моё лекарство.",
     "alternatives": [],
-    "note": "",
-    "favorite": false
+    "note": "Допустим также трёхсложный вариант /ˈmedɪsən/ (мэ́дисэн).",
+    "favorite": false,
+    "pronunciationRu": "мэ́дсэн",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-144",
@@ -2029,7 +2469,10 @@
     "exampleRu": "У меня болит ухо.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "пэйн",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-145",
@@ -2043,7 +2486,10 @@
     "exampleRu": "У меня пищевая аллергия.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "э́лэджи",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-146",
@@ -2057,7 +2503,10 @@
     "exampleRu": "Это экстренная ситуация.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "имэ́джэнси",
+    "pronunciationNote": "/ɜː/ — долгий центральный гласный, без «й» и конечного «р»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-147",
@@ -2071,7 +2520,10 @@
     "exampleRu": "У меня есть туристическая страховка.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "иншу́эрэнс",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 1
   },
   {
     "id": "travel-148",
@@ -2085,7 +2537,10 @@
     "exampleRu": "Здесь безопасно плавать?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "сэйф",
+    "pronunciationNote": "",
+    "introducedIn": 1
   },
   {
     "id": "travel-149",
@@ -2099,7 +2554,10 @@
     "exampleRu": "Эта рыба опасная?",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "дэ́йнджэрэс",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 1
   },
   {
     "id": "travel-150",
@@ -2113,6 +2571,1710 @@
     "exampleRu": "Я плохо себя чувствую.",
     "alternatives": [],
     "note": "",
-    "favorite": false
+    "favorite": false,
+    "pronunciationRu": "фил сик",
+    "pronunciationNote": "",
+    "introducedIn": 1
+  },
+  {
+    "id": "travel-151",
+    "english": "can",
+    "russian": "мочь, уметь",
+    "ipa": "/kæn/",
+    "pos": "Глагол",
+    "category": "Модальные глаголы и конструкции",
+    "level": "A1",
+    "example": "Can you help me?",
+    "exampleRu": "Вы можете мне помочь?",
+    "alternatives": [],
+    "note": "Модальный глагол. Вопрос: Can you...? / Can we...? В беглой речи часто /kən/.",
+    "favorite": false,
+    "pronunciationRu": "кэн",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-152",
+    "english": "allow",
+    "russian": "разрешать",
+    "ipa": "/əˈlaʊ/",
+    "pos": "Глагол",
+    "category": "Основные глаголы",
+    "level": "A2",
+    "example": "Do you allow late check-out?",
+    "exampleRu": "Вы разрешаете поздний выезд?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "эла́у",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-153",
+    "english": "show",
+    "russian": "показывать",
+    "ipa": "/ʃəʊ/",
+    "pos": "Глагол",
+    "category": "Основные глаголы",
+    "level": "A1",
+    "example": "Could you show me the way?",
+    "exampleRu": "Не могли бы вы показать мне дорогу?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "шоу",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-154",
+    "english": "bring",
+    "russian": "приносить",
+    "ipa": "/brɪŋ/",
+    "pos": "Глагол",
+    "category": "Основные глаголы",
+    "level": "A1",
+    "example": "Could you bring some water?",
+    "exampleRu": "Не могли бы вы принести воды?",
+    "alternatives": [],
+    "note": "Не путай с bridge (мост).",
+    "favorite": false,
+    "pronunciationRu": "бринг",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-155",
+    "english": "use",
+    "russian": "использовать, пользоваться",
+    "ipa": "/juːz/",
+    "pos": "Глагол",
+    "category": "Основные глаголы",
+    "level": "A1",
+    "example": "Can we use the pool?",
+    "exampleRu": "Мы можем пользоваться бассейном?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "юз",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-156",
+    "english": "leave",
+    "russian": "оставлять, уезжать",
+    "ipa": "/liːv/",
+    "pos": "Глагол",
+    "category": "Основные глаголы",
+    "level": "A1",
+    "example": "Can we leave our luggage here?",
+    "exampleRu": "Мы можем оставить здесь багаж?",
+    "alternatives": [],
+    "note": "Оставить багаж — leave our luggage, не stay.",
+    "favorite": false,
+    "pronunciationRu": "лив",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-157",
+    "english": "keep",
+    "russian": "хранить, оставлять у себя",
+    "ipa": "/kiːp/",
+    "pos": "Глагол",
+    "category": "Основные глаголы",
+    "level": "A2",
+    "example": "Can you keep our bags here?",
+    "exampleRu": "Вы можете хранить наши сумки здесь?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "кип",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-158",
+    "english": "which",
+    "russian": "который, какой из",
+    "ipa": "/wɪtʃ/",
+    "pos": "Вопросительное слово",
+    "category": "Вопросительные слова",
+    "level": "A1",
+    "example": "Which gate is correct?",
+    "exampleRu": "Какой выход правильный?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "уич",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-159",
+    "english": "how long",
+    "russian": "как долго, сколько времени",
+    "ipa": "/haʊ lɒŋ/",
+    "pos": "Выражение",
+    "category": "Вопросительные слова",
+    "level": "A1",
+    "example": "How long is the trip?",
+    "exampleRu": "Сколько длится экскурсия?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "хау лонг",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет; /h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-160",
+    "english": "what time",
+    "russian": "во сколько",
+    "ipa": "/wɒt taɪm/",
+    "pos": "Выражение",
+    "category": "Вопросительные слова",
+    "level": "A1",
+    "example": "What time is breakfast?",
+    "exampleRu": "Во сколько завтрак?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "уот тайм",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-161",
+    "english": "next to",
+    "russian": "рядом с",
+    "ipa": "/nekst tə/",
+    "pos": "Предлог",
+    "category": "Время и направления",
+    "level": "A1",
+    "example": "It's next to the pool.",
+    "exampleRu": "Это рядом с бассейном.",
+    "alternatives": [
+      "beside"
+    ],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "нэкст тэ",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-162",
+    "english": "again",
+    "russian": "снова, ещё раз",
+    "ipa": "/əˈɡen/",
+    "pos": "Наречие",
+    "category": "Общение и вежливость",
+    "level": "A1",
+    "example": "Could you say that again?",
+    "exampleRu": "Не могли бы вы повторить?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "эгэ́н",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-163",
+    "english": "slowly",
+    "russian": "медленно",
+    "ipa": "/ˈsləʊli/",
+    "pos": "Наречие",
+    "category": "Общение и вежливость",
+    "level": "A2",
+    "example": "Please speak slowly.",
+    "exampleRu": "Говорите медленнее, пожалуйста.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "сло́ули",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-164",
+    "english": "together",
+    "russian": "вместе",
+    "ipa": "/təˈɡeðə/",
+    "pos": "Наречие",
+    "category": "Общение и вежливость",
+    "level": "A1",
+    "example": "We're travelling together.",
+    "exampleRu": "Мы путешествуем вместе.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "тэгэ́зэ",
+    "pronunciationNote": "/ð/ — язык между зубами, с голосом; «з» лишь подсказка; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-165",
+    "english": "carry-on",
+    "russian": "ручная кладь",
+    "ipa": "/ˈkæri ɒn/",
+    "pos": "Существительное",
+    "category": "Перелёт и багаж",
+    "level": "A2",
+    "example": "Is this carry-on luggage?",
+    "exampleRu": "Это ручная кладь?",
+    "alternatives": [
+      "hand luggage",
+      "carry-on luggage"
+    ],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "кэ́ри он",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-166",
+    "english": "cancelled",
+    "russian": "отменённый",
+    "ipa": "/ˈkænsəld/",
+    "pos": "Прилагательное",
+    "category": "Перелёт и багаж",
+    "level": "A2",
+    "example": "Is our flight cancelled?",
+    "exampleRu": "Наш рейс отменён?",
+    "alternatives": [
+      "canceled"
+    ],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "кэ́нсэлд",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-167",
+    "english": "boarding",
+    "russian": "посадка на самолёт",
+    "ipa": "/ˈbɔːdɪŋ/",
+    "pos": "Существительное",
+    "category": "Перелёт и багаж",
+    "level": "A2",
+    "example": "When does boarding start?",
+    "exampleRu": "Когда начинается посадка?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "бо́динг",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-168",
+    "english": "check-in",
+    "russian": "регистрация на рейс; заселение",
+    "ipa": "/ˈtʃek ɪn/",
+    "pos": "Существительное",
+    "category": "Перелёт и багаж",
+    "level": "A2",
+    "example": "Where is the check-in desk?",
+    "exampleRu": "Где стойка регистрации?",
+    "alternatives": [
+      "check in"
+    ],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "чэ́к-ин",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-169",
+    "english": "security",
+    "russian": "служба безопасности; досмотр",
+    "ipa": "/sɪˈkjʊərəti/",
+    "pos": "Существительное",
+    "category": "Перелёт и багаж",
+    "level": "A2",
+    "example": "We need to go through security.",
+    "exampleRu": "Нам нужно пройти досмотр.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "сикью́эрэти",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-170",
+    "english": "check-out",
+    "russian": "выезд из отеля",
+    "ipa": "/ˈtʃek aʊt/",
+    "pos": "Существительное",
+    "category": "Отель",
+    "level": "A2",
+    "example": "What time is check-out?",
+    "exampleRu": "Во сколько выезд?",
+    "alternatives": [
+      "check out"
+    ],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "чэ́к-аут",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-171",
+    "english": "cleaning",
+    "russian": "уборка",
+    "ipa": "/ˈkliːnɪŋ/",
+    "pos": "Существительное",
+    "category": "Отель",
+    "level": "A2",
+    "example": "Can we request room cleaning?",
+    "exampleRu": "Можно заказать уборку номера?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "кли́нинг",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-172",
+    "english": "complimentary",
+    "russian": "бесплатный, предоставляемый в подарок",
+    "ipa": "/ˌkɒmplɪˈmentəri/",
+    "pos": "Прилагательное",
+    "category": "Отель",
+    "level": "B1",
+    "example": "These drinks are complimentary.",
+    "exampleRu": "Эти напитки предоставляются бесплатно.",
+    "alternatives": [],
+    "note": "Не путай с compliment (комплимент). В тарифах — бесплатно или в подарок.",
+    "favorite": false,
+    "pronunciationRu": "комплимэ́нтэри",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-173",
+    "english": "extra charge",
+    "russian": "дополнительная плата",
+    "ipa": "/ˌekstrə ˈtʃɑːdʒ/",
+    "pos": "Существительное",
+    "category": "Отель",
+    "level": "A2",
+    "example": "Is there an extra charge?",
+    "exampleRu": "Нужно доплатить?",
+    "alternatives": [
+      "additional charge",
+      "extra fee"
+    ],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "э́кстрэ чадж",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-174",
+    "english": "honeymoon",
+    "russian": "медовый месяц",
+    "ipa": "/ˈhʌnimuːn/",
+    "pos": "Существительное",
+    "category": "Отель",
+    "level": "A2",
+    "example": "We're on our honeymoon.",
+    "exampleRu": "Мы в свадебном путешествии.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "ха́нимун",
+    "pronunciationNote": "/h/ — лёгкий выдох, не грубое русское «х».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-175",
+    "english": "changing room",
+    "russian": "раздевалка",
+    "ipa": "/ˈtʃeɪndʒɪŋ ruːm/",
+    "pos": "Существительное",
+    "category": "Отель",
+    "level": "A2",
+    "example": "Where is the changing room?",
+    "exampleRu": "Где находится раздевалка?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "чэ́йнджинг рум",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-176",
+    "english": "facilities",
+    "russian": "инфраструктура, удобства, объекты",
+    "ipa": "/fəˈsɪlətiz/",
+    "pos": "Существительное",
+    "category": "Отель",
+    "level": "B1",
+    "example": "Can we use the resort facilities?",
+    "exampleRu": "Мы можем пользоваться инфраструктурой курорта?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "фэси́лэтиз",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-177",
+    "english": "shower",
+    "russian": "душ",
+    "ipa": "/ˈʃaʊə/",
+    "pos": "Существительное",
+    "category": "Отель",
+    "level": "A1",
+    "example": "The shower isn't working.",
+    "exampleRu": "Душ не работает.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "ша́уэ",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-178",
+    "english": "private pool",
+    "russian": "частный бассейн",
+    "ipa": "/ˈpraɪvət puːl/",
+    "pos": "Существительное",
+    "category": "Отель",
+    "level": "A2",
+    "example": "Our villa has a private pool.",
+    "exampleRu": "У нашей виллы есть частный бассейн.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "пра́йвэт пул",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-179",
+    "english": "seafood",
+    "russian": "морепродукты",
+    "ipa": "/ˈsiːfuːd/",
+    "pos": "Существительное",
+    "category": "Ресторан и бар",
+    "level": "A2",
+    "example": "Is seafood included?",
+    "exampleRu": "Морепродукты включены?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "си́фуд",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-180",
+    "english": "without",
+    "russian": "без",
+    "ipa": "/wɪˈðaʊt/",
+    "pos": "Предлог",
+    "category": "Ресторан и бар",
+    "level": "A1",
+    "example": "Can I have it without sugar?",
+    "exampleRu": "Можно мне это без сахара?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "уиза́ут",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в»; /ð/ — язык между зубами, с голосом; «з» лишь подсказка.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-181",
+    "english": "recommend",
+    "russian": "рекомендовать",
+    "ipa": "/ˌrekəˈmend/",
+    "pos": "Глагол",
+    "category": "Ресторан и бар",
+    "level": "A2",
+    "example": "What would you recommend?",
+    "exampleRu": "Что вы порекомендуете?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "рэкэмэ́нд",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-182",
+    "english": "strong",
+    "russian": "крепкий, сильный",
+    "ipa": "/strɒŋ/",
+    "pos": "Прилагательное",
+    "category": "Ресторан и бар",
+    "level": "A2",
+    "example": "Is this drink strong?",
+    "exampleRu": "Этот напиток крепкий?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "стронг",
+    "pronunciationNote": "/ŋ/ — носовой звук; в «нг» не произноси отдельное «г», если /ɡ/ нет.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-183",
+    "english": "refreshments",
+    "russian": "лёгкие закуски и напитки",
+    "ipa": "/rɪˈfreʃmənts/",
+    "pos": "Существительное",
+    "category": "Ресторан и бар",
+    "level": "B1",
+    "example": "Refreshments are included.",
+    "exampleRu": "Закуски и напитки включены.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "рифрэ́шмэнтс",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-184",
+    "english": "discount",
+    "russian": "скидка",
+    "ipa": "/ˈdɪskaʊnt/",
+    "pos": "Существительное",
+    "category": "Деньги и оплата",
+    "level": "A2",
+    "example": "Is there a honeymoon discount?",
+    "exampleRu": "Есть скидка для молодожёнов?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "ди́скаунт",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-185",
+    "english": "expensive",
+    "russian": "дорогой",
+    "ipa": "/ɪkˈspensɪv/",
+    "pos": "Прилагательное",
+    "category": "Деньги и оплата",
+    "level": "A1",
+    "example": "That's too expensive.",
+    "exampleRu": "Это слишком дорого.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "икспэ́нсив",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-186",
+    "english": "free",
+    "russian": "бесплатный, свободный",
+    "ipa": "/friː/",
+    "pos": "Прилагательное",
+    "category": "Деньги и оплата",
+    "level": "A1",
+    "example": "Is this service free?",
+    "exampleRu": "Эта услуга бесплатная?",
+    "alternatives": [
+      "free of charge"
+    ],
+    "note": "Free of charge — без оплаты; available — доступный или свободный.",
+    "favorite": false,
+    "pronunciationRu": "фри",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-187",
+    "english": "total",
+    "russian": "общая сумма, итоговый",
+    "ipa": "/ˈtəʊtəl/",
+    "pos": "Существительное",
+    "category": "Деньги и оплата",
+    "level": "A2",
+    "example": "What is the total amount?",
+    "exampleRu": "Какая итоговая сумма?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "то́утэл",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-188",
+    "english": "pool",
+    "russian": "бассейн",
+    "ipa": "/puːl/",
+    "pos": "Существительное",
+    "category": "Пляж и развлечения",
+    "level": "A1",
+    "example": "Is the pool open?",
+    "exampleRu": "Бассейн открыт?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "пул",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-189",
+    "english": "excursion",
+    "russian": "экскурсия",
+    "ipa": "/ɪkˈskɜːʃən/",
+    "pos": "Существительное",
+    "category": "Пляж и развлечения",
+    "level": "A2",
+    "example": "How much is this excursion?",
+    "exampleRu": "Сколько стоит эта экскурсия?",
+    "alternatives": [
+      "trip"
+    ],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "икскэ́шэн",
+    "pronunciationNote": "/ɜː/ — долгий центральный гласный, без «й» и конечного «р»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-190",
+    "english": "seaplane",
+    "russian": "гидросамолёт",
+    "ipa": "/ˈsiːpleɪn/",
+    "pos": "Существительное",
+    "category": "Пляж и развлечения",
+    "level": "A2",
+    "example": "When does the seaplane leave?",
+    "exampleRu": "Когда отправляется гидросамолёт?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "си́плэйн",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-191",
+    "english": "per person",
+    "russian": "на человека",
+    "ipa": "/pə ˈpɜːsən/",
+    "pos": "Выражение",
+    "category": "Пляж и развлечения",
+    "level": "A2",
+    "example": "Does it cost $85 per person?",
+    "exampleRu": "Это стоит 85 долларов на человека?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "пэ пэ́сэн",
+    "pronunciationNote": "/ɜː/ — долгий центральный гласный, без «й» и конечного «р»; /ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-192",
+    "english": "postpone",
+    "russian": "откладывать, переносить",
+    "ipa": "/pəˈspəʊn/",
+    "pos": "Глагол",
+    "category": "Пляж и развлечения",
+    "level": "B1",
+    "example": "Can we postpone the trip?",
+    "exampleRu": "Мы можем перенести экскурсию?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "пэспо́ун",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-193",
+    "english": "problem",
+    "russian": "проблема",
+    "ipa": "/ˈprɒbləm/",
+    "pos": "Существительное",
+    "category": "Здоровье и безопасность",
+    "level": "A1",
+    "example": "We have a problem.",
+    "exampleRu": "У нас проблема.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "про́блэм",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-194",
+    "english": "broken",
+    "russian": "сломанный, неисправный",
+    "ipa": "/ˈbrəʊkən/",
+    "pos": "Прилагательное",
+    "category": "Здоровье и безопасность",
+    "level": "A2",
+    "example": "The fan is broken.",
+    "exampleRu": "Вентилятор сломан.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "бро́укэн",
+    "pronunciationNote": "/ə/ в безударном слоге произносится очень коротко и нейтрально.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-195",
+    "english": "lost",
+    "russian": "потерянный; потерял",
+    "ipa": "/lɒst/",
+    "pos": "Глагол",
+    "category": "Здоровье и безопасность",
+    "level": "A2",
+    "example": "I lost my passport.",
+    "exampleRu": "Я потерял паспорт.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "лост",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-196",
+    "english": "enough",
+    "russian": "достаточно",
+    "ipa": "/ɪˈnʌf/",
+    "pos": "Наречие",
+    "category": "Здоровье и безопасность",
+    "level": "A2",
+    "example": "Is that enough?",
+    "exampleRu": "Этого достаточно?",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "ина́ф",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-197",
+    "english": "could",
+    "russian": "мог, мог бы; не могли бы вы",
+    "ipa": "/kʊd/",
+    "pos": "Глагол",
+    "category": "Модальные глаголы и конструкции",
+    "level": "A2",
+    "example": "Could you bring us two towels, please?",
+    "exampleRu": "Не могли бы вы принести нам два полотенца?",
+    "alternatives": [],
+    "note": "Модальный глагол. Вежливая просьба: Could you + глагол без to; также возможность или умение в прошлом.",
+    "favorite": false,
+    "pronunciationRu": "куд",
+    "pronunciationNote": "Буква l не произносится. /ʊ/ — короткий звук между русскими «у» и «ы».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-198",
+    "english": "may",
+    "russian": "можно, иметь разрешение; возможно",
+    "ipa": "/meɪ/",
+    "pos": "Глагол",
+    "category": "Модальные глаголы и конструкции",
+    "level": "A2",
+    "example": "May I see the menu, please?",
+    "exampleRu": "Можно мне посмотреть меню, пожалуйста?",
+    "alternatives": [],
+    "note": "Модальный глагол. May I...? — вежливо спросить разрешение; It may rain — возможно, будет дождь.",
+    "favorite": false,
+    "pronunciationRu": "мэй",
+    "pronunciationNote": "/eɪ/ — скользящий гласный, близкий к «эй».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-199",
+    "english": "might",
+    "russian": "может быть, возможно",
+    "ipa": "/maɪt/",
+    "pos": "Глагол",
+    "category": "Модальные глаголы и конструкции",
+    "level": "B1",
+    "example": "We might arrive late.",
+    "exampleRu": "Возможно, мы приедем поздно.",
+    "alternatives": [],
+    "note": "Модальный глагол. Обозначает неуверенную возможность. После might глагол без to.",
+    "favorite": false,
+    "pronunciationRu": "майт",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-200",
+    "english": "must",
+    "russian": "должен, обязан, необходимо",
+    "ipa": "/mʌst/",
+    "pos": "Глагол",
+    "category": "Модальные глаголы и конструкции",
+    "level": "A2",
+    "example": "Must we show our passports?",
+    "exampleRu": "Мы должны показать паспорта?",
+    "alternatives": [],
+    "note": "Модальный глагол. Mustn't — нельзя, запрет; don't have to — не нужно, отсутствие необходимости.",
+    "favorite": false,
+    "pronunciationRu": "маст",
+    "pronunciationNote": "/ʌ/ — короткий открытый гласный, приблизительно «а».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-201",
+    "english": "should",
+    "russian": "следует, стоит, должен (совет)",
+    "ipa": "/ʃʊd/",
+    "pos": "Глагол",
+    "category": "Модальные глаголы и конструкции",
+    "level": "A2",
+    "example": "What should we do now?",
+    "exampleRu": "Что нам теперь следует делать?",
+    "alternatives": [],
+    "note": "Модальный глагол. Используется для совета или рекомендации; менее категорично, чем must.",
+    "favorite": false,
+    "pronunciationRu": "шуд",
+    "pronunciationNote": "Буква l не произносится; /ʊ/ — короткий гласный.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-202",
+    "english": "shall",
+    "russian": "будем ли, давайте; должен (формально)",
+    "ipa": "/ʃæl/",
+    "pos": "Глагол",
+    "category": "Модальные глаголы и конструкции",
+    "level": "B1",
+    "example": "Shall we meet at reception?",
+    "exampleRu": "Встретимся на ресепшене?",
+    "alternatives": [],
+    "note": "Модальный глагол. Shall we...? — предложение совместного действия, особенно характерно для британского английского.",
+    "favorite": false,
+    "pronunciationRu": "шэл",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-203",
+    "english": "will",
+    "russian": "буду, будешь, будет; намерение",
+    "ipa": "/wɪl/",
+    "pos": "Глагол",
+    "category": "Модальные глаголы и конструкции",
+    "level": "A1",
+    "example": "Will the boat leave on time?",
+    "exampleRu": "Лодка отправится вовремя?",
+    "alternatives": [],
+    "note": "Модальный глагол. Обозначает будущее, обещание или намерение; will not = won't.",
+    "favorite": false,
+    "pronunciationRu": "уил",
+    "pronunciationNote": "/w/ — короткий переход от округлённых губ к гласному, не русское «в».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-204",
+    "english": "would",
+    "russian": "хотел бы, сделал бы; бы",
+    "ipa": "/wʊd/",
+    "pos": "Глагол",
+    "category": "Модальные глаголы и конструкции",
+    "level": "A2",
+    "example": "I would like a window seat.",
+    "exampleRu": "Я хотел бы место у окна.",
+    "alternatives": [],
+    "note": "Модальный глагол. Would like — вежливое выражение желания; Would you...? — просьба или предложение.",
+    "favorite": false,
+    "pronunciationRu": "ууд",
+    "pronunciationNote": "Буква l не произносится. /w/ — короткое движение округлённых губ; /ʊ/ — короткий гласный.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-205",
+    "english": "ought to",
+    "russian": "следует, стоит",
+    "ipa": "/ˈɔːt tə/",
+    "pos": "Выражение",
+    "category": "Модальные глаголы и конструкции",
+    "level": "B1",
+    "example": "We ought to book the transfer in advance.",
+    "exampleRu": "Нам следует забронировать трансфер заранее.",
+    "alternatives": [],
+    "note": "По смыслу близко к should, но используется с to; в повседневной речи should обычно проще.",
+    "favorite": false,
+    "pronunciationRu": "о́т тэ",
+    "pronunciationNote": "/ɔː/ — долгий «о»-подобный гласный; безударное /tə/ звучит приблизительно «тэ».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-206",
+    "english": "have to",
+    "russian": "приходится, нужно, необходимо",
+    "ipa": "/ˈhæf tə/",
+    "pos": "Выражение",
+    "category": "Модальные глаголы и конструкции",
+    "level": "A2",
+    "example": "Do we have to collect our luggage in Doha?",
+    "exampleRu": "Нам нужно получать багаж в Дохе?",
+    "alternatives": [],
+    "note": "Have to — необходимость; вопрос Do we have to...?; отрицание don't have to означает «не обязательно».",
+    "favorite": false,
+    "pronunciationRu": "хэ́ф тэ",
+    "pronunciationNote": "Перед to звук /v/ обычно оглушается до /f/. /æ/ — открытый гласный; /ə/ — краткий нейтральный.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-207",
+    "english": "need to",
+    "russian": "нужно, необходимо",
+    "ipa": "/ˈniːd tə/",
+    "pos": "Выражение",
+    "category": "Модальные глаголы и конструкции",
+    "level": "A1",
+    "example": "We need to check in at the airport.",
+    "exampleRu": "Нам нужно зарегистрироваться в аэропорту.",
+    "alternatives": [],
+    "note": "Need to + глагол; вопрос Do we need to...?; отрицание don't need to.",
+    "favorite": false,
+    "pronunciationRu": "ни́д тэ",
+    "pronunciationNote": "/iː/ — долгий гласный; /tə/ — обычная безударная форма to.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-208",
+    "english": "be able to",
+    "russian": "быть в состоянии, мочь, иметь возможность",
+    "ipa": "/biː ˈeɪbəl tə/",
+    "pos": "Выражение",
+    "category": "Модальные глаголы и конструкции",
+    "level": "B1",
+    "example": "Will we be able to use the pool before check-in?",
+    "exampleRu": "Сможем ли мы пользоваться бассейном до заселения?",
+    "alternatives": [],
+    "note": "Be able to изменяется по времени: am/is/are able to, was/were able to, will be able to.",
+    "favorite": false,
+    "pronunciationRu": "би э́йбэл тэ",
+    "pronunciationNote": "/eɪ/ — близко к «эй»; /ə/ — краткий нейтральный гласный.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-209",
+    "english": "be allowed to",
+    "russian": "иметь разрешение, можно, быть вправе",
+    "ipa": "/biː əˈlaʊd tə/",
+    "pos": "Выражение",
+    "category": "Модальные глаголы и конструкции",
+    "level": "B1",
+    "example": "Are we allowed to swim here?",
+    "exampleRu": "Нам разрешено здесь плавать?",
+    "alternatives": [],
+    "note": "Be allowed to — разрешение; вопрос Are we allowed to...?",
+    "favorite": false,
+    "pronunciationRu": "би эла́уд тэ",
+    "pronunciationNote": "/aʊ/ — скользящий гласный, похожий на «ау»; /ə/ — краткий безударный.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-210",
+    "english": "zero",
+    "russian": "ноль",
+    "ipa": "/ˈzɪərəʊ/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "The cost is zero dollars.",
+    "exampleRu": "Стоимость — ноль долларов.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "зи́эроу",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-211",
+    "english": "one",
+    "russian": "один",
+    "ipa": "/wʌn/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "One ticket, please.",
+    "exampleRu": "Один билет, пожалуйста.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "уан",
+    "pronunciationNote": "/w/ — округлить губы и быстро перейти к гласному; не «в».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-212",
+    "english": "two",
+    "russian": "два",
+    "ipa": "/tuː/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "Two towels, please.",
+    "exampleRu": "Два полотенца, пожалуйста.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "ту",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-213",
+    "english": "three",
+    "russian": "три",
+    "ipa": "/θriː/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "Three people are coming.",
+    "exampleRu": "Приедут три человека.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "сри",
+    "pronunciationNote": "/θ/ — язык слегка между зубами, выдох без голоса; «с» лишь приближение.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-214",
+    "english": "four",
+    "russian": "четыре",
+    "ipa": "/fɔː/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "We need four bottles of water.",
+    "exampleRu": "Нам нужны четыре бутылки воды.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "фо",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-215",
+    "english": "five",
+    "russian": "пять",
+    "ipa": "/faɪv/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "I'll be there in five minutes.",
+    "exampleRu": "Я буду там через пять минут.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "файв",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-216",
+    "english": "six",
+    "russian": "шесть",
+    "ipa": "/sɪks/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "Dinner starts at six.",
+    "exampleRu": "Ужин начинается в шесть.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "сикс",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-217",
+    "english": "seven",
+    "russian": "семь",
+    "ipa": "/ˈsevən/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "Breakfast starts at seven.",
+    "exampleRu": "Завтрак начинается в семь.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "сэ́вэн",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-218",
+    "english": "eight",
+    "russian": "восемь",
+    "ipa": "/eɪt/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "We leave at eight.",
+    "exampleRu": "Мы отправляемся в восемь.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "эйт",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-219",
+    "english": "nine",
+    "russian": "девять",
+    "ipa": "/naɪn/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "We're staying for nine nights.",
+    "exampleRu": "Мы остаёмся на девять ночей.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "найн",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-220",
+    "english": "ten",
+    "russian": "десять",
+    "ipa": "/ten/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "It's ten dollars.",
+    "exampleRu": "Это стоит десять долларов.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "тэн",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-221",
+    "english": "eleven",
+    "russian": "одиннадцать",
+    "ipa": "/ɪˈlevən/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "Check-out is at eleven.",
+    "exampleRu": "Выезд в одиннадцать.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "илэ́вэн",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-222",
+    "english": "twelve",
+    "russian": "двенадцать",
+    "ipa": "/twelv/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "There are twelve people on the boat.",
+    "exampleRu": "На лодке двенадцать человек.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "туэлв",
+    "pronunciationNote": "/w/ — округлить губы и быстро перейти к гласному; не «в».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-223",
+    "english": "thirteen",
+    "russian": "тринадцать",
+    "ipa": "/ˌθɜːˈtiːn/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "Gate thirteen is over there.",
+    "exampleRu": "Выход номер тринадцать находится там.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "сэти́н",
+    "pronunciationNote": "/θ/ — язык слегка между зубами, выдох без голоса; «с» лишь приближение; /ɜː/ — долгий центральный гласный без конечного «р».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-224",
+    "english": "fourteen",
+    "russian": "четырнадцать",
+    "ipa": "/ˌfɔːˈtiːn/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "There are fourteen seats.",
+    "exampleRu": "Есть четырнадцать мест.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "фоти́н",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-225",
+    "english": "fifteen",
+    "russian": "пятнадцать",
+    "ipa": "/ˌfɪfˈtiːn/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "It's a fifteen-minute walk.",
+    "exampleRu": "Идти пятнадцать минут.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "фифти́н",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-226",
+    "english": "sixteen",
+    "russian": "шестнадцать",
+    "ipa": "/ˌsɪksˈtiːn/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "It costs sixteen dollars.",
+    "exampleRu": "Это стоит шестнадцать долларов.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "сиксти́н",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-227",
+    "english": "seventeen",
+    "russian": "семнадцать",
+    "ipa": "/ˌsevənˈtiːn/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "We are at gate seventeen.",
+    "exampleRu": "Мы у выхода номер семнадцать.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "сэвэнти́н",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-228",
+    "english": "eighteen",
+    "russian": "восемнадцать",
+    "ipa": "/ˌeɪˈtiːn/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "There are eighteen guests.",
+    "exampleRu": "Здесь восемнадцать гостей.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "эйти́н",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-229",
+    "english": "nineteen",
+    "russian": "девятнадцать",
+    "ipa": "/ˌnaɪnˈtiːn/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "It costs nineteen dollars.",
+    "exampleRu": "Это стоит девятнадцать долларов.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "найнти́н",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-230",
+    "english": "twenty",
+    "russian": "двадцать",
+    "ipa": "/ˈtwenti/",
+    "pos": "Числительное",
+    "category": "Числительные",
+    "level": "A1",
+    "example": "We leave in twenty minutes.",
+    "exampleRu": "Мы отправляемся через двадцать минут.",
+    "alternatives": [],
+    "note": "",
+    "favorite": false,
+    "pronunciationRu": "туэ́нти",
+    "pronunciationNote": "/w/ — округлить губы и быстро перейти к гласному; не «в».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-231",
+    "english": "Monday",
+    "russian": "понедельник",
+    "ipa": "/ˈmʌndeɪ/",
+    "pos": "Существительное",
+    "category": "Дни недели",
+    "level": "A1",
+    "example": "We arrive on Monday.",
+    "exampleRu": "Мы приезжаем в понедельник.",
+    "alternatives": [],
+    "note": "Дни недели пишутся с заглавной буквы; с днями используется on.",
+    "favorite": false,
+    "pronunciationRu": "ма́ндэй",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-232",
+    "english": "Tuesday",
+    "russian": "вторник",
+    "ipa": "/ˈtjuːzdeɪ/",
+    "pos": "Существительное",
+    "category": "Дни недели",
+    "level": "A1",
+    "example": "The tour is on Tuesday.",
+    "exampleRu": "Экскурсия во вторник.",
+    "alternatives": [],
+    "note": "Дни недели пишутся с заглавной буквы; с днями используется on.",
+    "favorite": false,
+    "pronunciationRu": "тью́здэй",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-233",
+    "english": "Wednesday",
+    "russian": "среда",
+    "ipa": "/ˈwenzdeɪ/",
+    "pos": "Существительное",
+    "category": "Дни недели",
+    "level": "A1",
+    "example": "We're going fishing on Wednesday.",
+    "exampleRu": "Мы поедем на рыбалку в среду.",
+    "alternatives": [],
+    "note": "Дни недели пишутся с заглавной буквы; с днями используется on. Буква d в первом слоге не произносится.",
+    "favorite": false,
+    "pronunciationRu": "уэ́нздэй",
+    "pronunciationNote": "/w/ — округлить губы и быстро перейти к гласному; не «в».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-234",
+    "english": "Thursday",
+    "russian": "четверг",
+    "ipa": "/ˈθɜːzdeɪ/",
+    "pos": "Существительное",
+    "category": "Дни недели",
+    "level": "A1",
+    "example": "Can we book for Thursday?",
+    "exampleRu": "Можно забронировать на четверг?",
+    "alternatives": [],
+    "note": "Дни недели пишутся с заглавной буквы; с днями используется on.",
+    "favorite": false,
+    "pronunciationRu": "сэ́здэй",
+    "pronunciationNote": "/θ/ — язык слегка между зубами, выдох без голоса; «с» лишь приближение; /ɜː/ — долгий центральный гласный без конечного «р».",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-235",
+    "english": "Friday",
+    "russian": "пятница",
+    "ipa": "/ˈfraɪdeɪ/",
+    "pos": "Существительное",
+    "category": "Дни недели",
+    "level": "A1",
+    "example": "We leave on Friday.",
+    "exampleRu": "Мы уезжаем в пятницу.",
+    "alternatives": [],
+    "note": "Дни недели пишутся с заглавной буквы; с днями используется on.",
+    "favorite": false,
+    "pronunciationRu": "фра́йдэй",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-236",
+    "english": "Saturday",
+    "russian": "суббота",
+    "ipa": "/ˈsætədeɪ/",
+    "pos": "Существительное",
+    "category": "Дни недели",
+    "level": "A1",
+    "example": "Is the spa open on Saturday?",
+    "exampleRu": "Спа открыт в субботу?",
+    "alternatives": [],
+    "note": "Дни недели пишутся с заглавной буквы; с днями используется on.",
+    "favorite": false,
+    "pronunciationRu": "сэ́тэдэй",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э»; /ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-237",
+    "english": "Sunday",
+    "russian": "воскресенье",
+    "ipa": "/ˈsʌndeɪ/",
+    "pos": "Существительное",
+    "category": "Дни недели",
+    "level": "A1",
+    "example": "We'll relax on Sunday.",
+    "exampleRu": "В воскресенье мы будем отдыхать.",
+    "alternatives": [],
+    "note": "Дни недели пишутся с заглавной буквы; с днями используется on.",
+    "favorite": false,
+    "pronunciationRu": "са́ндэй",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-238",
+    "english": "January",
+    "russian": "январь",
+    "ipa": "/ˈdʒænjuəri/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "We can book in January.",
+    "exampleRu": "Мы можем забронировать в январе.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "джэ́ньюэри",
+    "pronunciationNote": "/æ/ — открытый звук между «а» и «э»; /ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-239",
+    "english": "February",
+    "russian": "февраль",
+    "ipa": "/ˈfebruəri/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "We are travelling in February.",
+    "exampleRu": "Мы путешествуем в феврале.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "фэ́бруэри",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-240",
+    "english": "March",
+    "russian": "март",
+    "ipa": "/mɑːtʃ/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "Our trip is in March.",
+    "exampleRu": "Наша поездка в марте.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "мач",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-241",
+    "english": "April",
+    "russian": "апрель",
+    "ipa": "/ˈeɪprəl/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "Is the hotel open in April?",
+    "exampleRu": "Отель открыт в апреле?",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "э́йпрэл",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-242",
+    "english": "May",
+    "russian": "май",
+    "ipa": "/meɪ/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "We are going away in May.",
+    "exampleRu": "Мы уезжаем в мае.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in. Не путай с модальным глаголом may (можно, возможно).",
+    "favorite": false,
+    "pronunciationRu": "мэй",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-243",
+    "english": "June",
+    "russian": "июнь",
+    "ipa": "/dʒuːn/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "The hotel is busy in June.",
+    "exampleRu": "В июне отель загружен.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "джун",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-244",
+    "english": "July",
+    "russian": "июль",
+    "ipa": "/dʒuˈlaɪ/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "Our holiday is in July.",
+    "exampleRu": "Наш отпуск в июле.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "джула́й",
+    "pronunciationNote": "",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-245",
+    "english": "August",
+    "russian": "август",
+    "ipa": "/ˈɔːɡəst/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "We booked a trip for August.",
+    "exampleRu": "Мы забронировали поездку на август.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "о́гэст",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-246",
+    "english": "September",
+    "russian": "сентябрь",
+    "ipa": "/sepˈtembə/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "We are flying in September.",
+    "exampleRu": "Мы летим в сентябре.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "сэптэ́мбэ",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-247",
+    "english": "October",
+    "russian": "октябрь",
+    "ipa": "/ɒkˈtəʊbə/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "Is it available in October?",
+    "exampleRu": "Это доступно в октябре?",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "окто́убэ",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-248",
+    "english": "November",
+    "russian": "ноябрь",
+    "ipa": "/nəʊˈvembə/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "We return in November.",
+    "exampleRu": "Мы возвращаемся в ноябре.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "ноувэ́мбэ",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
+  },
+  {
+    "id": "travel-249",
+    "english": "December",
+    "russian": "декабрь",
+    "ipa": "/dɪˈsembə/",
+    "pos": "Существительное",
+    "category": "Месяцы",
+    "level": "A1",
+    "example": "We have a reservation for December.",
+    "exampleRu": "У нас бронь на декабрь.",
+    "alternatives": [],
+    "note": "Название месяца пишется с заглавной буквы; с месяцами используется in.",
+    "favorite": false,
+    "pronunciationRu": "дисэ́мбэ",
+    "pronunciationNote": "/ə/ — очень короткий нейтральный гласный в безударном слоге.",
+    "introducedIn": 2
   }
 ]
