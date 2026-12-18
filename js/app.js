@@ -5,6 +5,7 @@ import {checkWritten,selectWords,createCards} from './training.js';
 import {metrics,dailySeries,byCategory,byMode,hardest,formatDuration} from './statistics.js';
 import {speak,speechAvailable,englishVoices} from './speech.js';
 import {parseImport,previewImport,applyImport,toCSV,download} from './import-export.js?v=3';
+import {grammarView} from './grammar.js?v=4';
 
 const $=(s,root=document)=>root.querySelector(s);
 const $$=(s,root=document)=>[...root.querySelectorAll(s)];
@@ -22,7 +23,7 @@ const options=(list,current,placeholder)=> (placeholder!==undefined?option('',pl
 const empty=(title,description,button='')=>`<div class="empty"><strong>${esc(title)}</strong><p>${esc(description)}</p>${button}</div>`;
 const btn=(action,label,kind='',extra='')=>`<button type="button" class="btn ${kind}" data-action="${action}" ${extra}>${label}</button>`;
 const speakBtn=(text,label='Озвучить')=>`<button type="button" class="btn small" data-action="speak" data-text="${esc(text)}" title="${esc(label)}" aria-label="${esc(label)}">♪ ${esc(label)}</button>`;
-const titles={home:'Главная',training:'Тренировка',dictionary:'Словарь',stats:'Статистика',settings:'Настройки'};
+const titles={home:'Главная',training:'Тренировка',dictionary:'Словарь',grammar:'Грамматика',stats:'Статистика',settings:'Настройки'};
 const modeInfo={enru:'Вспомните перевод и оцените себя.',ruen:'Вспомните английское слово.',write:'Введите слово и проверьте написание.',choice:'Выберите один из четырёх вариантов.',problem:'Повторите слова, которые даются сложнее.'};
 let toastTimer;
 function toast(message){const el=$('#toast');el.textContent=message;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,4500)}
@@ -60,6 +61,7 @@ function render(){
   if(page==='home')main.innerHTML=homeView();
   if(page==='dictionary'){main.innerHTML=dictionaryView();renderDictionaryList()}
   if(page==='training'){main.innerHTML=session?sessionView():result?resultView():trainingView();if(!session&&!result)syncConfig()}
+  if(page==='grammar')main.innerHTML=pageHead('Грамматика','Времена английского языка и числительные')+grammarView();
   if(page==='stats'){main.innerHTML=statsView();requestAnimationFrame(drawLine)}
   if(page==='settings'){main.innerHTML=settingsView();settingsWasRendered=true}
 }
@@ -359,6 +361,7 @@ function actionHandler(action,el){
 }
 document.addEventListener('click',e=>{
   const nav=e.target.closest('[data-nav]');if(nav){e.preventDefault();navigate(nav.dataset.nav);return}
+  const jump=e.target.closest('[data-grammar-jump]');if(jump){document.getElementById(jump.dataset.grammarJump)?.scrollIntoView({block:'start'});return}
   const action=e.target.closest('[data-action]');if(action){try{actionHandler(action.dataset.action,action)}catch(err){notice('Ошибка: '+err.message)}}
 });
 document.addEventListener('input',e=>{
