@@ -1,4 +1,4 @@
-import {FIELDS,LABELS,normalizeWord,duplicateKey,norm,uid} from './vocabulary.js?v=3';
+import {FIELDS,LABELS,normalizeWord,duplicateKey,norm,uid} from './vocabulary.js?v=5';
 export function parseDelimited(text,delimiter){
   text=text.replace(/^\uFEFF/,'');const rows=[];let row=[],field='',quoted=false;
   for(let i=0;i<text.length;i++){
