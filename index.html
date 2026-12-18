@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>My English — учите слова каждый день</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">К содержанию</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#home" data-nav="home"><span class="brand-mark">Me<span>.</span></span><span>My English<small>Твой английский</small></span></a>
+      <nav class="nav" aria-label="Основное меню">
+        <button data-nav="home" class="nav-item active"><span class="nav-icon" aria-hidden="true">⌂</span><span>Главная</span></button>
+        <button data-nav="training" class="nav-item"><span class="nav-icon" aria-hidden="true">▱</span><span>Тренировка</span></button>
+        <button data-nav="dictionary" class="nav-item"><span class="nav-icon" aria-hidden="true">≡</span><span>Словарь</span></button>
+        <button data-nav="stats" class="nav-item"><span class="nav-icon" aria-hidden="true">▥</span><span>Статистика</span></button>
+        <button data-nav="settings" class="nav-item"><span class="nav-icon" aria-hidden="true">⚙</span><span>Настройки</span></button>
+      </nav>
+      <div class="sidebar-footer"><div class="mini-goal"><span>Цель обучения</span><strong id="side-goal">—</strong><div class="meter"><span id="side-meter"></span></div></div><small>My English · v1.0</small></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">Me<span>.</span></span> My English</div><span class="desktop-label" id="breadcrumb">Главная</span><div class="top-actions"><button class="icon-button" id="theme-toggle" data-action="theme" aria-label="Сменить тему" title="Сменить тему">☾</button></div></header>
+      <div id="notice" hidden role="alert"></div>
+      <main id="main" tabindex="-1"><div class="loading"><span class="spinner"></span> Загружаем словарь…</div></main>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>Для работы My English необходимо включить JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

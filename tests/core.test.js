@@ -1,0 +1,85 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {readFileSync} from 'node:fs';
+import {normalizeWord,searchVocabulary,duplicateKey,CATEGORIES} from '../js/vocabulary.js';
+import {checkWritten,selectWords,createCards,makeChoices} from '../js/training.js';
+import {updateProgress,statusOf,dayKey,isProblem} from '../js/progress.js';
+import {Store,LocalAdapter,emptyState,validateBackup,STORAGE_KEY} from '../js/storage.js';
+import {parseImport,previewImport,applyImport,toCSV,parseDelimited} from '../js/import-export.js';
+import {metrics,dailySeries,byCategory,byMode} from '../js/statistics.js';
+const seed=JSON.parse(readFileSync(new URL('../data/vocabulary.json',import.meta.url),'utf8'));
+const words=seed.map(w=>normalizeWord(w));
+const memory=()=>{const data=new Map();return {getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v)}};
+const answer=(mode,result,day,wordId=words[0].id)=>({mode,result,day,at:day+'T10:00:00',wordId,sessionMode:mode,sessionId:'test'});
+test('150 distinct complete starter records in 13 categories',()=>{
+  assert.equal(seed.length,150);assert.equal(new Set(words.map(duplicateKey)).size,150);assert.equal(new Set(words.map(w=>w.id)).size,150);
+  assert.deepEqual([...new Set(words.map(w=>w.category))],CATEGORIES);
+  for(const w of words)for(const k of ['english','russian','ipa','pos','category','level','example','exampleRu'])assert.ok(w[k]);
+});
+test('normalization, variants, spacing and typo are distinct',()=>{
+  const w=normalizeWord({english:'hand luggage',russian:'ручная кладь',alternatives:'carry-on baggage; cabin bag'});
+  assert.equal(checkWritten('  HAND    LUGGAGE ',w),'correct');assert.equal(checkWritten('cabin bag',w),'correct');
+  assert.equal(checkWritten('hand lugage',w),'typo');assert.equal(checkWritten('hand lugggae',w),'typo');assert.equal(checkWritten('passport',w),'wrong');
+  assert.throws(()=>normalizeWord({english:'   ',russian:'тест'}));assert.notEqual(normalizeWord({english:'test',russian:'тест',id:'__proto__'}).id,'__proto__');
+});
+test('all modes construct playable cards and problem mode prioritizes failures',()=>{
+  const p={[words[0].id]:updateProgress(null,answer('write','typo','2027-01-01'))};
+  for(const mode of ['enru','ruen','write','choice','problem']){
+    const picked=selectWords(words,p,{mode,count:10,shuffle:true});
+    const cards=createCards(picked,words,mode);assert.ok(cards.length);assert.equal(cards[0].mode,mode);
+    if(mode==='choice')for(const c of cards){assert.equal(c.options.length,4);assert.equal(new Set(c.options).size,4);assert.ok(c.options.includes(c.word[c.direction==='enru'?'russian':'english']))}
+    if(mode==='problem')assert.equal(cards[0].word.id,words[0].id);
+  }
+  assert.deepEqual(createCards(words.slice(0,1),words.slice(0,1),'choice'),[]);
+  assert.deepEqual(selectWords([],{}, {mode:'enru',count:10}),[]);
+});
+test('choice excludes lexical ambiguities',()=>{
+  const w=normalizeWord({english:'book',russian:'бронировать',alternatives:'reserve'});
+  const pool=[w,normalizeWord({english:'reserve',russian:'бронировать; резервировать'}),...words.slice(10,30)];
+  const choices=makeChoices(w,pool,'ruen');assert.equal(choices.length,4);assert.ok(!choices.includes('reserve'));assert.ok(choices.includes('book'));
+});
+test('mastery requires three different days and both active directions; failures trigger review',()=>{
+  let p=null;
+  for(let i=1;i<=4;i++)p=updateProgress(p,answer('choice','correct','2027-01-0'+i));
+  assert.equal(statusOf(p),'learning');
+  p=updateProgress(p,answer('enru','correct','2027-01-01'));
+  p=updateProgress(p,answer('ruen','correct','2027-01-02'));
+  assert.notEqual(statusOf(p),'mastered');
+  p=updateProgress(p,answer('write','correct','2027-01-03'));assert.equal(statusOf(p),'mastered');
+  p=updateProgress(p,answer('ruen','wrong','2027-01-04'));assert.equal(statusOf(p),'review');assert.ok(isProblem(p));
+  p=updateProgress(p,answer('enru','correct','2027-01-05'));assert.equal(statusOf(p),'review');
+  p=updateProgress(p,answer('ruen','correct','2027-01-06'));assert.equal(statusOf(p),'mastered');
+});
+test('reload preserves edits, learned progress and an intentionally empty dictionary',async()=>{
+  const mem=memory(),adapter=new LocalAdapter(mem);let store=new Store(adapter);await store.init(async()=>seed);
+  store.state.words[0].english='edited';store.state.answers.push(answer('write','wrong','2027-01-01'));store.state.progress[words[0].id]=updateProgress(null,store.state.answers[0]);store.save();
+  store=new Store(adapter);await store.init(async()=>{throw Error('should not seed')});
+  assert.equal(store.state.words[0].english,'edited');assert.equal(store.state.progress[words[0].id].wrong,1);
+  store.state.words=[];store.save();store=new Store(adapter);await store.init(async()=>seed);assert.equal(store.state.words.length,0);
+});
+test('corrupt storage remains untouched and quota errors are reported',async()=>{
+  const mem=memory(),messages=[];mem.setItem(STORAGE_KEY,'oops');const s=new Store(new LocalAdapter(mem),x=>messages.push(x));
+  await s.init(async()=>seed);assert.equal(s.canSave,false);assert.equal(s.save(),false);assert.equal(mem.getItem(STORAGE_KEY),'oops');assert.ok(messages.length);
+  const failing=new Store(new LocalAdapter({getItem:()=>null,setItem(){throw Error('quota')}}),x=>messages.push(x));await failing.init(async()=>seed);assert.equal(failing.state.words.length,150);assert.match(messages.at(-1),/сохранить/);
+});
+test('backup restore validates, preserves settings and reconstructs answer progress',()=>{
+  const s=emptyState();s.words=words.slice(0,2);s.settings.theme='dark';s.answers=[answer('enru','correct','2027-01-01')];s.sessions=[{id:'test',mode:'enru',startedAt:'2027-01-01T10:00:00',duration:1000,finished:true}];
+  const restore=validateBackup(JSON.parse(JSON.stringify(s)));assert.equal(restore.settings.theme,'dark');assert.equal(restore.sessions[0].correct,1);assert.equal(restore.progress[words[0].id].correct,1);
+  assert.throws(()=>validateBackup({words:[]}));assert.throws(()=>validateBackup({...s,version:9}));assert.throws(()=>validateBackup({...s,words:[s.words[0],s.words[0]]}));
+});
+test('CSV quoting, TSV with no header, JSON and import skip/update',()=>{
+  const w=normalizeWord({english:'a "test", yes',russian:'тест; да',example:'one\ntwo',alternatives:['test a','yes']});
+  const parsed=parseImport(toCSV([w]));let entries=previewImport(parsed,parsed.mapping,[]);assert.equal(entries[0].word.example,'one\ntwo');assert.equal(entries[0].word.english,w.english);
+  const tab=parseImport('hello\tпривет\nwater\tвода');assert.equal(tab.rows.length,2);assert.equal(tab.mapping.english,0);
+  assert.equal(parseDelimited('a,"b,c"\n1,2',',')[0][1],'b,c');
+  const json=parseImport(JSON.stringify([{english:w.english,russian:w.russian,note:'new'}]));assert.equal(previewImport(json,json.mapping,[w])[0].action,'skip');
+  entries=previewImport(json,json.mapping,[w],'update');assert.equal(entries[0].word.id,w.id);assert.equal(entries[0].word.note,'new');
+  const s=emptyState();s.words=[w];applyImport(entries,s);assert.equal(s.words.length,1);assert.equal(s.words[0].note,'new');
+  assert.equal(previewImport(parseImport('english,russian\nhi,\n'),{english:0,russian:1},[])[0].action,'invalid');
+});
+test('search/filter/sort and statistics are computed from actual results',()=>{
+  const s=emptyState();s.words=words;s.answers=[answer('enru','correct','2027-01-01'),answer('write','wrong','2027-01-01',words[1].id)];s.progress={[words[0].id]:updateProgress(null,s.answers[0]),[words[1].id]:updateProgress(null,s.answers[1])};
+  const m=metrics(s,new Date('2027-01-01T12:00:00'));assert.equal(m.accuracy,50);assert.equal(m.todayStudied,2);assert.equal(m.todayNew,2);assert.equal(m.counts.new,148);
+  assert.equal(dailySeries(s.answers,14,new Date('2027-01-01T12:00:00')).at(-1).count,2);assert.equal(byCategory(s).reduce((n,x)=>n+x.total,0),150);assert.equal(byMode(s.answers).find(x=>x.mode==='write').percent,0);
+  const filtered=searchVocabulary(words,{q:'паспорт',category:'Аэропорт',sort:'alphabet'},s.progress,statusOf);assert.equal(filtered[0].english,'passport');
+});
