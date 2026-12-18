@@ -1,4 +1,4 @@
-import {CATEGORIES,normalizeWord,norm,uid} from './vocabulary.js';
+import {CATEGORIES,normalizeWord,norm,uid} from './vocabulary.js?v=2';
 import {rebuildProgress,dayKey,MODES} from './progress.js';
 export const VERSION=1;
 export const SEED_EDITION=2;

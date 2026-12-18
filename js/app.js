@@ -1,10 +1,10 @@
-import {Store,LocalAdapter,defaultSettings,normalizeSettings} from './storage.js';
-import {LEVELS,POS,FIELDS,LABELS,normalizeWord,duplicateKey,searchVocabulary,uid} from './vocabulary.js';
+import {Store,LocalAdapter,defaultSettings,normalizeSettings} from './storage.js?v=2';
+import {LEVELS,POS,FIELDS,LABELS,normalizeWord,duplicateKey,searchVocabulary,uid} from './vocabulary.js?v=2';
 import {MODES,STATUSES,statusOf,updateProgress,dayKey,accuracy,isProblem} from './progress.js';
 import {checkWritten,selectWords,createCards} from './training.js';
 import {metrics,dailySeries,byCategory,byMode,hardest,formatDuration} from './statistics.js';
 import {speak,speechAvailable,englishVoices} from './speech.js';
-import {parseImport,previewImport,applyImport,toCSV,download} from './import-export.js';
+import {parseImport,previewImport,applyImport,toCSV,download} from './import-export.js?v=2';
 
 const $=(s,root=document)=>root.querySelector(s);
 const $$=(s,root=document)=>[...root.querySelectorAll(s)];
